@@ -48,3 +48,35 @@ document.getElementById("registerBtn").addEventListener("click", function(event)
         email, password, dob, username, country, city, phone
     });
 });
+
+
+// Password strength check function
+document.getElementById("passwordInput").addEventListener("input", function() {
+    const password = this.value;
+    const strengthText = document.getElementById("passwordStrength");
+    
+    let strength = "Weak";
+    let color = "red";
+    
+    // Check if password contains only lowercase letters
+    const lowercaseCheck = /[a-z]/.test(password);
+    const uppercaseCheck = /[A-Z]/.test(password);
+    const numberCheck = /[0-9]/.test(password);
+
+    // Set strength based on conditions
+    if (lowercaseCheck && uppercaseCheck && numberCheck) {
+        strength = "Strong";
+        color = "green";
+    } else if (lowercaseCheck && uppercaseCheck) {
+        strength = "Normal";
+        color = "orange";
+    }
+
+    // Update the displayed strength
+    strengthText.textContent = `Strength: ${strength}`;
+    strengthText.style.color = color;
+});
+
+
+
+

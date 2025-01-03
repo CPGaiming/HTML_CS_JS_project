@@ -254,3 +254,58 @@ nav ul li {
     font-size: 0.9em;
     margin-top: 5px;
 }
+
+.password-strength {
+    font-size: 0.9em;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.password-strength {
+    color: red; /* Default color */
+}
+
+
+.info-h1 {
+    margin-left: 40px;
+}
+
+.info-image {
+    display: flex;
+    justify-content: center;
+    padding: var(--space-l);
+}
+
+.info-h4 {
+    text-align: center;
+}
+
+
+.auth-button {
+    margin-left: 40px;
+    padding: 4px 8px;
+    font-size: 0.75rem;
+    background: linear-gradient(1deg, #FF5F5F, #FF1A1A);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background .2s;
+  }
+  
+.auth-button:hover {
+    background-position: -25px -25px;
+  }
+
+
+.auth-form-h3 {
+        margin-left: 40px;
+    }
+    
+.auth-form-input {
+        margin-left: 40px;
+        width: 300px;
+    }
