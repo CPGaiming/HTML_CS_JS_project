@@ -326,3 +326,22 @@ nav ul li {
 .pir-list-h4 {
     margin-left: 25px;
 }
+
+
+.HTB-image {
+    display: flex;
+    justify-content: center;
+    padding: var(--space-l);
+}
+
+.HTB-h1 {
+    margin-left: 40px;
+}
+
+.HTB-h3 {
+    margin-left: 40px;
+}
+
+.HTB-h4 {
+    margin-left: 40px;
+}
