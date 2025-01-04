@@ -345,3 +345,25 @@ nav ul li {
 .HTB-h4 {
     margin-left: 40px;
 }
+
+.Gar-image {
+    display: flex;
+    justify-content: center;
+    padding: var(--space-l);
+}
+
+.gar-h1 {
+    margin-left: 40px;
+}
+
+.gar-h3 {
+    margin-left: 40px;
+}
+
+.gar-h4 {
+    margin-left: 40px;
+}
+
+.gar-list-h4 {
+    margin-left: 25px;
+}
