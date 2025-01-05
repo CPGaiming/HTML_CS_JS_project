@@ -9,51 +9,56 @@
 <body>
     <header>
         <div class="logo">
-            <img class="ty-pict  ty-logo-container__image cm-image" id="det_img_1182056267" 
+            <img class="ty-pict ty-logo-container__image cm-image" id="det_img_1182056267" 
             src="https://primeshop.ge/images/logos/9/PRIMESHOP-LOGO1.png" width="280" height="72" 
             alt="Myamazon.ge ინტერნეტ მაღაზია" title="Myamazon.ge ინტერნეტ მაღაზია">
         </div>
         <div class="search-bar">
-            <input type="text" placeholder="პროდუქციის ძებნა">
-            <button>Search</button>
+            <input type="text" id="searchInput" placeholder="პროდუქციის ძებნა">
+            <button id="searchButton" data-translate="searchButton">Search</button>
         </div>
 
         <div class="contact-info">
-            <span>591-401-029</span>
-            <span>591-401-099</span>
-            <span>591-401-023</span>
-            <span>032 2 401 401</span>
+            <span data-translate="contact1">591-401-029</span>
+            <span data-translate="contact2">591-401-099</span>
+            <span data-translate="contact3">591-401-023</span>
+            <span data-translate="contact4">032 2 401 401</span>
         </div>
+
+        <select id="languageSelect" onchange="toggleLanguage()" value="ka">
+            <option value="en">English</option>
+            <option value="ka" selected>Georgian</option>
+        </select>
+
     </header>
 
     <div class="new-menu">
         <ul>
-            <li><a href="./index.html">მთავარი</a></li>
-            <li><a href="./contact.html">კონტაქტი</a></li>
-            <li><a href="./info.html">ძირითადი ინფორმაცია</a></li>
-            <li><a href="./HowToBuy.html">როგორ შევიძინოთ</a></li>
-            <li><a href="./pirobebi.html">მიწოდების პირობები</a></li>
-            <li><a href="./garantia.html">გარანტია</a></li>
-            <li><a href=".//registration.html">რეგისტრაცია</a></li>
-            <li><a href="./authorisation.html">ავტორიზაცია</a></li>
+            <li><a href="./index.html" id="homeLink" data-translate="homeLink">მთავარი</a></li>
+            <li><a href="./contact.html" id="contactLink" data-translate="contactLink">კონტაქტი</a></li>
+            <li><a href="./info.html" id="infoLink" data-translate="infoLink">ძირითადი ინფორმაცია</a></li>
+            <li><a href="./HowToBuy.html" id="howToBuyLink" data-translate="howToBuyLink">როგორ შევიძინოთ</a></li>
+            <li><a href="./pirobebi.html" id="deliveryLink" data-translate="deliveryLink">მიწოდების პირობები</a></li>
+            <li><a href="./garantia.html" id="warrantyLink" data-translate="warrantyLink">გარანტია</a></li>
+            <li><a href="./registration.html" id="registrationLink" data-translate="registrationLink">რეგისტრაცია</a></li>
+            <li><a href="./authorisation.html" id="authorizationLink" data-translate="authorizationLink">ავტორიზაცია</a></li>
         </ul>
     </div>
 
-    <h3 class="auth-form-h3" id="email">ელ.ფოსტა *</h3>
+    <h3 class="auth-form-h3" id="email" data-translate="email">ელ.ფოსტა *</h3>
     <input type="text" id="authemailInput" class="reg-form-input">
     <span id="authemailError" class="autherror-message"></span> 
 
     <br> <br>
 
-    <h3 class="auth-form-h3">პაროლი *</h3>
+    <h3 class="auth-form-h3" data-translate="password">პაროლი *</h3>
     <input type="password" id="authpasswordInput" class="auth-form-input">
 
     <br> <br>
 
-    <button class="auth-button" id="auth-Btn">log in</button>
+    <button class="auth-button" id="auth-Btn" data-translate="loginButton">log in</button>
 
-
-
+    <script src="./language.js"></script>
     <script src="./script.js" ></script>
 </body>
 </html>

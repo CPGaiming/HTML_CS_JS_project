@@ -1,63 +1,20 @@
 {
+  "contact": {
     "en": {
-      "title": "Contact",
-      "search_placeholder": "Search for products",
-      "search_button": "Search",
-      "contact_info": [
-        "591-401-029",
-        "591-401-099",
-        "591-401-023",
-        "032 2 401 401"
-      ],
-      "menu": {
-        "home": "Home",
-        "contact": "Contact",
-        "info": "Main Information",
-        "how_to_buy": "How to Buy",
-        "delivery_terms": "Delivery Terms",
-        "warranty": "Warranty",
-        "registration": "Registration",
-        "authorization": "Authorization"
-      },
-      "contact_header": "Contact",
-      "contact_form_info": "You can use the following methods to contact us:",
-      "contact_methods": [
-        "Call Center: ✆ 591-401-023 ✆ 591-401-029 ✆ 591-401-099",
-        "Facebook Messenger:  <a href='https://www.facebook.com/usastoregeo' target='_blank'>U.S.S Store • American Warehouse</a>",
-        "Contact Email: info@primeshop.ge"
-      ],
-      "message_form_info": "You can also send a message through the special communication form after registration",
-      "registration_button": "Register"
+      "contactTitle": "Contact",
+      "phone": "Phone Center: ✆ 591-401-023 ✆ 591-401-029 ✆ 591-401-099",
+      "facebookMessenger": "Facebook Messenger: ",
+      "email": "Contact Email: info@primeshop.ge",
+      "messageTitle": "You can send messages through the special communication form after registration.",
+      "registrationButton": "Registration"
     },
     "ka": {
-      "title": "კონტაქტი",
-      "search_placeholder": "პროდუქციის ძებნა",
-      "search_button": "ძებნა",
-      "contact_info": [
-        "591-401-029",
-        "591-401-099",
-        "591-401-023",
-        "032 2 401 401"
-      ],
-      "menu": {
-        "home": "მთავარი",
-        "contact": "კონტაქტი",
-        "info": "ძირითადი ინფორმაცია",
-        "how_to_buy": "როგორ შევიძინოთ",
-        "delivery_terms": "მიწოდების პირობები",
-        "warranty": "გარანტია",
-        "registration": "რეგისტრაცია",
-        "authorization": "ავტორიზაცია"
-      },
-      "contact_header": "კონტაქტი",
-      "contact_form_info": "ჩვენთან საკონტაქტოდ შეგიძლიათ გამოიყენოთ შემდეგი ფორმები:",
-      "contact_methods": [
-        "სატელეფონო ცენტრი: ✆ 591-401-023 ✆ 591-401-029 ✆ 591-401-099",
-        "Facebook მესენჯერი:  <a href='https://www.facebook.com/usastoregeo' target='_blank'>U.S.S Store • ამერიკული საწყობი</a>",
-        "საკონტაქტო ელ ფოსტა: info@primeshop.ge"
-      ],
-      "message_form_info": "შეტყობინების გამოგზავნა შეგიძლიათ სპეციალური საკომუნიკაციო ფორმის საშუალებითაც რეგისტრაციის შემდეგ",
-      "registration_button": "რეგისტრაცია"
+      "contactTitle": "კონტაქტი",
+      "phone": "სატელეფონო ცენტრი: ✆ 591-401-023 ✆ 591-401-029 ✆ 591-401-099",
+      "facebookMessenger": "Facebook მესენჯერი: ",
+      "email": "საკონტაქტო ელ ფოსტა: info@primeshop.ge",
+      "messageTitle": "შეტყობინების გამოგზავნა შეგიძლიათ სპეციალური საკომუნიკაციო ფორმის საშუალებითაც რეგისტრაციის შემდეგ",
+      "registrationButton": "რეგისტრაცია"
     }
   }
-  
+}

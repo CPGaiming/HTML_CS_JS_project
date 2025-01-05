@@ -1,27 +1,49 @@
 {
     "index": {
-        "en": {
-            "searchPlaceholder": "Search for products",
-            "searchButton": "Search",
-            "bannerTitle": "Seasonal Christmas Sales!",
-            "bannerText": "Everything on discount now!",
-            "product1": { "name": "Christmas Tree", "price": "20% Off" },
-            "product2": { "name": "Snowy Tree", "price": "25% Off" },
-            "product3": { "name": "Decorated Tree", "price": "33% Off" },
-            "product4": { "name": "Festive Tree", "price": "39% Off" }
-        },
-        "ka": {
-            "searchPlaceholder": "პროდუქციის ძებნა",
-            "searchButton": "ძიება",
-            "bannerTitle": "საშობაო ფასდაკლებები!",
-            "bannerText": "ყველაფერი ფასდაკლებით!",
-            "product1": { "name": "ნაძვის ხე", "price": "20% ფასდაკლება" },
-            "product2": { "name": "თოვლიანი ხე", "price": "25% ფასდაკლება" },
-            "product3": { "name": "დეკორირებული ხე", "price": "33% ფასდაკლება" },
-            "product4": { "name": "სადღესასწაულო ხე", "price": "39% ფასდაკლება" }
-        }
+      "en": {
+        "searchPlaceholder": "Search for products",
+        "searchButton": "Search",
+        "bannerTitle": "Seasonal Christmas Sales!",
+        "bannerText": "Everything on discount now!",
+        "product1_name": "Christmas Tree",
+        "product1_price": "20% Off",
+        "product2_name": "Snowy Tree",
+        "product2_price": "25% Off",
+        "product3_name": "Decorated Tree",
+        "product3_price": "33% Off",
+        "product4_name": "Festive Tree",
+        "product4_price": "39% Off",
+        "homeLink": "Home",
+        "contactLink": "Contact",
+        "infoLink": "About",
+        "howToBuyLink": "How to Buy",
+        "deliveryLink": "Delivery Terms",
+        "warrantyLink": "Warranty",
+        "registrationLink": "Registration",
+        "authorizationLink": "Authorization"
+      },
+      "ka": {
+        "searchPlaceholder": "პროდუქციის ძებნა",
+        "searchButton": "ძიება",
+        "bannerTitle": "საშობაო ფასდაკლებები!",
+        "bannerText": "ყველაფერი ფასდაკლებით!",
+        "product1_name": "ნაძვის ხე",
+        "product1_price": "20% ფასდაკლება",
+        "product2_name": "თოვლიანი ხე",
+        "product2_price": "25% ფასდაკლება",
+        "product3_name": "დეკორირებული ხე",
+        "product3_price": "33% ფასდაკლება",
+        "product4_name": "სადღესასწაულო ხე",
+        "product4_price": "39% ფასდაკლება",
+        "homeLink": "მთავარი",
+        "contactLink": "კონტაქტი",
+        "infoLink": "ძირითადი ინფორმაცია",
+        "howToBuyLink": "როგორ შევიძინოთ",
+        "deliveryLink": "მიწოდების პირობები",
+        "warrantyLink": "გარანტია",
+        "registrationLink": "რეგისტრაცია",
+        "authorizationLink": "ავტორიზაცია"
+      }
     }
-
-}
-
-
+  }
+  

@@ -1,61 +1,132 @@
 {
-    "en": {
-      "header": {
-        "searchPlaceholder": "Search for products",
-        "contactInfo": ["591-401-029", "591-401-099", "591-401-023", "032 2 401 401"]
+  "translations": {
+    "logoAlt": {
+      "en": "Myamazon.ge Online Store",
+      "ka": "Myamazon.ge ინტერნეტ მაღაზია"
+    },
+    "logoTitle": {
+      "en": "Myamazon.ge Online Store",
+      "ka": "Myamazon.ge ინტერნეტ მაღაზია"
+    },
+    "searchPlaceholder": {
+      "en": "Search for products",
+      "ka": "პროდუქციის ძებნა"
+    },
+    "searchButton": {
+      "en": "Search",
+      "ka": "ძებნა"
+    },
+    "contactNumbers": [
+      {
+        "en": "591-401-029",
+        "ka": "591-401-029"
       },
-      "menu": {
-        "home": "Home",
-        "contact": "Contact",
-        "info": "Basic Information",
-        "howToBuy": "How to Buy",
-        "deliveryTerms": "Delivery Terms",
-        "warranty": "Warranty",
-        "registration": "Registration",
-        "authorization": "Authorization"
+      {
+        "en": "591-401-099",
+        "ka": "591-401-099"
       },
-      "title": "Warranty, Exchange, and Return",
-      "content": {
-        "intro": "When purchasing an item from the electronics category, its serial number is linked to the customer's invoice and electronically registered. Upon request, a printed warranty voucher may be provided, though electronic vouchers are mainly used.",
-        "commercialWarranty": {
-          "header": "Commercial Warranty:",
-          "content": "A commercial warranty implies additional obligations by the seller or manufacturer (the warranty issuer) towards the customer, beyond the statutory warranty, to repair, replace, or service the product free of charge."
-        },
-        "returnAndExchange": {
-          "header": "Return and Exchange of Products:",
-          "statutoryWarranty": "Consumers have the right to use statutory warranty conditions for the products purchased, within 2 years of delivery.",
-          "returnProcedure": "The customer can return the product within 14 calendar days after receiving it, with the company required to refund the purchase price within 14 calendar days of receiving the return notice."
-        }
+      {
+        "en": "591-401-023",
+        "ka": "591-401-023"
+      },
+      {
+        "en": "032 2 401 401",
+        "ka": "032 2 401 401"
+      }
+    ],
+    "menu": {
+      "homeLink": {
+        "en": "Home",
+        "ka": "მთავარი"
+      },
+      "contactLink": {
+        "en": "Contact",
+        "ka": "კონტაქტი"
+      },
+      "infoLink": {
+        "en": "Basic Information",
+        "ka": "ძირითადი ინფორმაცია"
+      },
+      "howToBuyLink": {
+        "en": "How to Buy",
+        "ka": "როგორ შევიძინოთ"
+      },
+      "deliveryLink": {
+        "en": "Delivery Conditions",
+        "ka": "მიწოდების პირობები"
+      },
+      "warrantyLink": {
+        "en": "Warranty",
+        "ka": "გარანტია"
+      },
+      "registrationLink": {
+        "en": "Registration",
+        "ka": "რეგისტრაცია"
+      },
+      "authorizationLink": {
+        "en": "Authorization",
+        "ka": "ავტორიზაცია"
       }
     },
-    "ka": {
-      "header": {
-        "searchPlaceholder": "პროდუქციის ძებნა",
-        "contactInfo": ["591-401-029", "591-401-099", "591-401-023", "032 2 401 401"]
+    "garH1": {
+      "en": "Warranty, Exchange, and Return",
+      "ka": "გარანტია, შეცვლა და უკან დაბრუნება"
+    },
+    "garImageAlt": {
+      "en": "Official Warranty Image",
+      "ka": "ოფიციალური საგარანტიო სურათი"
+    },
+    "garH4_1": {
+      "en": "When purchasing an item from the electronics category, its serial number is linked to the customer's invoice and electronically recorded. Upon request, a printed warranty card can be provided; however, we primarily use electronic cards.",
+      "ka": "ტექნიკის კატეგორიიდან ნივთის შეძენისას, მისი სერიული ნომერი ებმება მომხმარებლის ინვოისს და ავღრიცხავთ ელექტრონულად, მოთხოვნის შემთხვევაში შესაძლებელია საგარანტიო ტალონის ბეჭდური სახით მიწოდება, თუმცა ძირითადად ვიყენებთ ელექტრონულ ტალონებს."
+    },
+    "garH3_1": {
+      "en": "Commercial Warranty:",
+      "ka": "კომერციული გარანტია :"
+    },
+    "garH4_2": {
+      "en": "A commercial warranty implies additional and free obligations for replacement, repair, or other services beyond the legal guarantee provided by the seller or manufacturer.",
+      "ka": "კომერციული გარანტია გულისხმობს, მოვაჭრის ან მწარმოებლის (გარანტიის გამცემის) მიერ, კანონისმიერი გარანტიის (ხელშეკრულებასთან შესაბამისობის უზრუნველყოფის ვალდებულების) გარდა, მომხამრებლის სასარგებლოდ დამატებით და უსასყიდლოდ ნაკისრი გადახდილი ფასის ანაზღაურების საქონლის შეცვლის, შეკეთების ან მომსახურების სხვა ვალდებულებებს."
+    },
+    "garH4_3": {
+      "en": "The terms of the commercial warranty are individual for each product, and information is provided to the customer accordingly.",
+      "ka": "კომერციული გარანტიის პირობები (ხანგრძლივობა, მოქმედების ტერიტორია, მოთხოვნის ხანდაზმულობის ვადა, მოვაჭრის სახელი და მისამართი) თითოეულ საქონელზე არის ინდივიდუალური და მომხამრებელს ინფორმაცია მიეწოდება ინდივიდუალურად."
+    },
+    "warrantyList": {
+      "title": {
+        "en": "Warranty Conditions",
+        "ka": "საგარანტიო პირობები"
       },
-      "menu": {
-        "home": "მთავარი",
-        "contact": "კონტაქტი",
-        "info": "ძირითადი ინფორმაცია",
-        "howToBuy": "როგორ შევიძინოთ",
-        "deliveryTerms": "მიწოდების პირობები",
-        "warranty": "გარანტია",
-        "registration": "რეგისტრაცია",
-        "authorization": "ავტორიზაცია"
-      },
-      "title": "გარანტია, შეცვლა და უკან დაბრუნება",
-      "content": {
-        "intro": "ტექნიკის კატეგორიიდან ნივთის შეძენისას, მისი სერიული ნომერი ებმება მომხმარებლის ინვოისს და ავღრიცხავთ ელექტრონულად. მოთხოვნის შემთხვევაში შესაძლებელია საგარანტიო ტალონის ბეჭდური სახით მიწოდება, თუმცა ძირითადად ვიყენებთ ელექტრონულ ტალონებს.",
-        "commercialWarranty": {
-          "header": "კომერციული გარანტია :",
-          "content": "კომერციული გარანტია გულისხმობს, მოვაჭრის ან მწარმოებლის (გარანტიის გამცემის) მიერ, კანონისმიერი გარანტიის (ხელშეკრულებასთან შესაბამისობის უზრუნველყოფის ვალდებულების) გარდა, მომხამრებლის სასარგებლოდ დამატებით და უსასყიდლოდ ნაკისრი გადახდილი ფასის ანაზღაურების საქონლის შეცვლის, შეკეთების ან მომსახურების სხვა ვალდებულებებს."
+      "items": [
+        {
+          "en": "The warranty period starts from the date of receipt.",
+          "ka": "საგარანტიო ვადის ათვლა იწყება მიღება-ჩაბარების გაფორმების დღიდან"
         },
-        "returnAndExchange": {
-          "header": "პროდუქტის უკან დაბრუნება და შეცვლა:",
-          "statutoryWarranty": "მომხმარებელს უფლება აქვს, ისარგებლოს კანონისმიერი გარანტიით გათვალისწინებული უფლებებით, საქონლის მისთვის გადაცემიდან 2 წლის განმავლობაში.",
-          "returnProcedure": "მომხმარებელს უფლება აქვს ნივთის ჩაბარებიდან 14 კალენდარული დღის განმავლობაში დააფიქსიროს მოთხოვნა შეძენილი ნივთის უკან დაბრუნების თაობაზე."
+        {
+          "en": "Contact us at the hotline for warranty service: 032 2 100 300.",
+          "ka": "საგარანტიო მომსახურების მისაღებად უნდა დაგვიკავშირდეთ აიმარტის ცხელ ხაზზე: 032 2 100 300"
+        },
+        {
+          "en": "The average time to resolve issues is 14 calendar days.",
+          "ka": "სერვისში ნივთის მოხვედრიდან, მაღაზიის მხრიდან პრობლემის მოგვარების საშუალო ვადაა 14 კალენდარული დღე"
         }
-      }
+      ]
+    },
+    "productReturnPolicy": {
+      "title": {
+        "en": "Product Return Policy",
+        "ka": "პროდუქტის დაბრუნების წესი"
+      },
+      "items": [
+        {
+          "en": "Customers can request a return within 14 calendar days.",
+          "ka": "მომხმარებელს უფლება აქვს ნივთის ჩაბარებიდან 14 კალენდარული დღის განმავლობაში დააფიქსიროს მოთხოვნა შეძენილი ნივთის უკან დაბრუნების თაობაზე."
+        },
+        {
+          "en": "Returns must be initiated through the hotline, email, or social media.",
+          "ka": "დაბრუნების მოთხოვნა უნდა დაფიქსირდეს ცხელი ხაზით, ელექტრონული ფოსტით ან სოციალური მედიის საშუალებით."
+        }
+      ]
     }
   }
-  
+}

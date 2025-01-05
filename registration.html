@@ -24,6 +24,12 @@
             <span>591-401-023</span>
             <span>032 2 401 401</span>
         </div>
+
+        <select id="languageSelect" onchange="toggleLanguage()" value="ka">
+            <option value="en">English</option>
+            <option value="ka" selected>Georgian</option>
+        </select>
+
     </header>
 
     <div class="new-menu">
@@ -42,58 +48,58 @@
 
 
     <h3 class="reg-form-h3" id="email">ელ.ფოსტა *</h3>
-<input type="text" id="emailInput" class="reg-form-input">
-<span id="emailError" class="error-message"></span> <!-- Error message for email -->
+    <input type="text" id="emailInput" class="reg-form-input">
+    <span id="emailError" class="error-message"></span> <!-- Error message for email -->
 
-<br> <br>
+    <br> <br>
 
-<h3 class="reg-form-h3">პაროლი *</h3>
-<input type="password" id="passwordInput" class="reg-form-input">
-<span id="passwordStrength" class="password-strength"></span> <!-- Password strength indicator -->
+    <h3 class="reg-form-h3">პაროლი *</h3>
+    <input type="password" id="passwordInput" class="reg-form-input">
+    <span id="passwordStrength" class="password-strength"></span> <!-- Password strength indicator -->
 
-<br> <br>
+    <br> <br>
 
 
-<h3 class="reg-form-h3">დაადასტურეთ პაროლი *</h3> 
-<input type="password" id="confirmPasswordInput" class="reg-form-input">
-<span id="confirmPasswordError" class="error-message"></span> <!-- Error message for confirm password -->
+    <h3 class="reg-form-h3">დაადასტურეთ პაროლი *</h3> 
+    <input type="password" id="confirmPasswordInput" class="reg-form-input">
+    <span id="confirmPasswordError" class="error-message"></span> <!-- Error message for confirm password -->
 
-<br> <br>
+    <br> <br>
 
-<h3 class="reg-form-h3">რეგისტრაციის თარიღი *</h3> 
-<input type="date" id="dobInput" class="reg-form-input">
-<span id="dobError" class="error-message"></span> <!-- Error message for date of birth -->
+    <h3 class="reg-form-h3">რეგისტრაციის თარიღი *</h3> 
+    <input type="date" id="dobInput" class="reg-form-input">
+    <span id="dobError" class="error-message"></span> <!-- Error message for date of birth -->
 
-<br> <br>
+    <br> <br>
 
-<h3 class="reg-form-h3">მომხმარებლის სახელი *</h3> 
-<input type="text" id="usernameInput" class="reg-form-input">
-<span id="usernameError" class="error-message"></span> <!-- Error message for username -->
+    <h3 class="reg-form-h3">მომხმარებლის სახელი *</h3> 
+    <input type="text" id="usernameInput" class="reg-form-input">
+    <span id="usernameError" class="error-message"></span> <!-- Error message for username -->
 
-<br> <br>
+    <br> <br>
 
-<h3 class="reg-form-h3">ქვეყანა *</h3> 
-<input type="text" id="countryInput" class="reg-form-input">
-<span id="countryError" class="error-message"></span> <!-- Error message for country -->
+    <h3 class="reg-form-h3">ქვეყანა *</h3> 
+    <input type="text" id="countryInput" class="reg-form-input">
+    <span id="countryError" class="error-message"></span> <!-- Error message for country -->
 
-<br> <br>
+    <br> <br>
     
-<h3 class="reg-form-h3">ქალაქი *</h3> 
-<input type="text" id="cityInput" class="reg-form-input">
-<span id="cityError" class="error-message"></span> <!-- Error message for city -->
+    <h3 class="reg-form-h3">ქალაქი *</h3> 
+    <input type="text" id="cityInput" class="reg-form-input">
+    <span id="cityError" class="error-message"></span> <!-- Error message for city -->
 
-<br> <br>
+    <br> <br>
 
-<h3 class="reg-form-h3">მობილურის ნომერი *</h3> 
-<input type="number" id="phoneInput" class="reg-form-input">
-<span id="phoneError" class="error-message"></span> <!-- Error message for phone -->
+    <h3 class="reg-form-h3">მობილურის ნომერი *</h3> 
+    <input type="number" id="phoneInput" class="reg-form-input">
+    <span id="phoneError" class="error-message"></span> <!-- Error message for phone -->
 
-<br> <br>
+    <br> <br>
 
-<button class="reg-button" id="registerBtn">register</button>
+    <button class="reg-button" id="registerBtn">register</button>
 
 
-
+    <script src="./language.js"></script>
     <script src="./script.js" ></script>
 </body>
 </html>

@@ -1,0 +1,30 @@
+{
+  "authorisation": {
+    "en": {
+      "email": "Email *",
+      "password": "Password *",
+      "loginButton": "Log In",
+      "homeLink": "Home",
+      "contactLink": "Contact",
+      "infoLink": "Info",
+      "howToBuyLink": "How to Buy",
+      "deliveryLink": "Delivery Terms",
+      "warrantyLink": "Warranty",
+      "registrationLink": "Registration",
+      "authorizationLink": "Authorization"
+    },
+    "ka": {
+      "email": "ელ.ფოსტა *",
+      "password": "პაროლი *",
+      "loginButton": "შესვლა",
+      "homeLink": "მთავარი",
+      "contactLink": "კონტაქტი",
+      "infoLink": "ძირითადი ინფორმაცია",
+      "howToBuyLink": "როგორ შევიძინოთ",
+      "deliveryLink": "მიწოდების პირობები",
+      "warrantyLink": "გარანტია",
+      "registrationLink": "რეგისტრაცია",
+      "authorizationLink": "ავტორიზაცია"
+    }
+  }
+}

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ka">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,13 +9,13 @@
 <body>
     <header>
         <div class="logo">
-            <img class="ty-pict  ty-logo-container__image cm-image" id="det_img_1182056267" 
+            <img class="ty-pict ty-logo-container__image cm-image" id="det_img_1182056267" 
             src="https://primeshop.ge/images/logos/9/PRIMESHOP-LOGO1.png" width="250" height="50" 
-            alt="Myamazon.ge ინტერნეტ მაღაზია" title="Myamazon.ge ინტერნეტ მაღაზია">
+            alt="Myamazon.ge" title="Myamazon.ge">
         </div>
         <div class="search-bar">
-            <input type="text" placeholder="პროდუქციის ძებნა">
-            <button>Search</button>
+            <input type="text" id="searchInput" placeholder="პროდუქციის ძებნა" data-translate="searchPlaceholder">
+            <button id="searchButton" data-translate="searchButton">ძიება</button>
         </div>
 
         <div class="contact-info">
@@ -24,19 +24,24 @@
             <span>591-401-023</span>
             <span>032 2 401 401</span>
         </div>
-    </header>
 
+        <!-- Language Select Dropdown with default Georgian selected -->
+        <select id="languageSelect" onchange="toggleLanguage()" value="ka">
+            <option value="en">English</option>
+            <option value="ka" selected>Georgian</option>
+        </select>
+    </header>
 
     <div class="new-menu">
         <ul>
-            <li><a href="./index.html">მთავარი</a></li>
-            <li><a href="./contact.html">კონტაქტი</a></li>
-            <li><a href="./info.html">ძირითადი ინფორმაცია</a></li>
-            <li><a href="./HowToBuy.html">როგორ შევიძინოთ</a></li>
-            <li><a href="./pirobebi.html">მიწოდების პირობები</a></li>
-            <li><a href="./garantia.html">გარანტია</a></li>
-            <li><a href=".//registration.html">რეგისტრაცია</a></li>
-            <li><a href="./authorisation.html">ავტორიზაცია</a></li>
+            <li><a href="./index.html" id="homeLink" data-translate="homeLink">მთავარი</a></li>
+            <li><a href="./contact.html" id="contactLink" data-translate="contactLink">კონტაქტი</a></li>
+            <li><a href="./info.html" id="infoLink" data-translate="infoLink">ძირითადი ინფორმაცია</a></li>
+            <li><a href="./HowToBuy.html" id="howToBuyLink" data-translate="howToBuyLink">როგორ შევიძინოთ</a></li>
+            <li><a href="./pirobebi.html" id="deliveryLink" data-translate="deliveryLink">მიწოდების პირობები</a></li>
+            <li><a href="./garantia.html" id="warrantyLink" data-translate="warrantyLink">გარანტია</a></li>
+            <li><a href="./registration.html" id="registrationLink" data-translate="registrationLink">რეგისტრაცია</a></li>
+            <li><a href="./authorisation.html" id="authorizationLink" data-translate="authorizationLink">ავტორიზაცია</a></li>
         </ul>
     </div>
 
@@ -44,33 +49,34 @@
     alt="" title="" width="1905" height="400" style="opacity: 1;">
 
     <div class="banner">
-        <h2>Seasonal Christmas Sales!</h2>
-        <p>Everything on discount now!</p>
+        <h2 id="bannerTitle" data-translate="bannerTitle">საშობაო ფასდაკლებები!</h2>
+        <p id="bannerText" data-translate="bannerText">ყველაფერი ფასდაკლებით!</p>
     </div>
 
     <section class="products">
         <div class="product">
             <img src="https://via.placeholder.com/150" alt="Product 1">
-            <h3>Christmas Tree</h3>
-            <p class="price">20% Off</p>
+            <h3 id="product1Name" data-translate="product1_name">ნაძვის ხე</h3>
+            <p class="price" id="product1Price" data-translate="product1_price">20% ფასდაკლება</p>
         </div>
         <div class="product">
             <img src="https://via.placeholder.com/150" alt="Product 2">
-            <h3>Snowy Tree</h3>
-            <p class="price">25% Off</p>
+            <h3 id="product2Name" data-translate="product2_name">თოვლიანი ხე</h3>
+            <p class="price" id="product2Price" data-translate="product2_price">25% ფასდაკლება</p>
         </div>
         <div class="product">
             <img src="https://via.placeholder.com/150" alt="Product 3">
-            <h3>Decorated Tree</h3>
-            <p class="price">33% Off</p>
+            <h3 id="product3Name" data-translate="product3_name">დეკორირებული ხე</h3>
+            <p class="price" id="product3Price" data-translate="product3_price">33% ფასდაკლება</p>
         </div>
         <div class="product">
             <img src="https://via.placeholder.com/150" alt="Product 4">
-            <h3>Festive Tree</h3>
-            <p class="price">39% Off</p>
+            <h3 id="product4Name" data-translate="product4_name">სადღესასწაულო ხე</h3>
+            <p class="price" id="product4Price" data-translate="product4_price">39% ფასდაკლება</p>
         </div>
     </section>
 
-    <script src="./script.js" ></script>
+    <script src="./language.js"></script>
+    <script src="./script.js"></script>
 </body>
 </html>

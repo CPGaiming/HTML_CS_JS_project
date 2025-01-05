@@ -9,64 +9,67 @@
 <body>
     <header>
         <div class="logo">
-            <img class="ty-pict  ty-logo-container__image cm-image" id="det_img_1182056267" 
+            <img class="ty-pict ty-logo-container__image cm-image" id="det_img_1182056267" 
             src="https://primeshop.ge/images/logos/9/PRIMESHOP-LOGO1.png" width="280" height="72" 
             alt="Myamazon.ge ინტერნეტ მაღაზია" title="Myamazon.ge ინტერნეტ მაღაზია">
         </div>
         <div class="search-bar">
             <input type="text" placeholder="პროდუქციის ძებნა">
-            <button>Search</button>
+            <button data-translate="searchButton">Search</button>
         </div>
 
         <div class="contact-info">
-            <span>591-401-029</span>
-            <span>591-401-099</span>
-            <span>591-401-023</span>
-            <span>032 2 401 401</span>
+            <span data-translate="contact1">591-401-029</span>
+            <span data-translate="contact2">591-401-099</span>
+            <span data-translate="contact3">591-401-023</span>
+            <span data-translate="contact4">032 2 401 401</span>
         </div>
+
+        <select id="languageSelect" onchange="toggleLanguage()" value="ka">
+            <option value="en">English</option>
+            <option value="ka" selected>Georgian</option>
+        </select>
+
     </header>
 
     <div class="new-menu">
         <ul>
-            <li><a href="./index.html">მთავარი</a></li>
-            <li><a href="./contact.html">კონტაქტი</a></li>
-            <li><a href="./info.html">ძირითადი ინფორმაცია</a></li>
-            <li><a href="./HowToBuy.html">როგორ შევიძინოთ</a></li>
-            <li><a href="./pirobebi.html">მიწოდების პირობები</a></li>
-            <li><a href="./garantia.html">გარანტია</a></li>
-            <li><a href=".//registration.html">რეგისტრაცია</a></li>
-            <li><a href="./authorisation.html">ავტორიზაცია</a></li>
+            <li><a href="./index.html" id="homeLink" data-translate="homeLink">მთავარი</a></li>
+            <li><a href="./contact.html" id="contactLink" data-translate="contactLink">კონტაქტი</a></li>
+            <li><a href="./info.html" id="infoLink" data-translate="infoLink">ძირითადი ინფორმაცია</a></li>
+            <li><a href="./HowToBuy.html" id="howToBuyLink" data-translate="howToBuyLink">როგორ შევიძინოთ</a></li>
+            <li><a href="./pirobebi.html" id="deliveryLink" data-translate="deliveryLink">მიწოდების პირობები</a></li>
+            <li><a href="./garantia.html" id="warrantyLink" data-translate="warrantyLink">გარანტია</a></li>
+            <li><a href="./registration.html" id="registrationLink" data-translate="registrationLink">რეგისტრაცია</a></li>
+            <li><a href="./authorisation.html" id="authorizationLink" data-translate="authorizationLink">ავტორიზაცია</a></li>
         </ul>
     </div>
 
-    <h1 class="contact-h1">კონტაქტი</h1>
+    <h1 class="contact-h1" data-translate="contactTitle">კონტაქტი</h1>
     
     <div class="contact-image">
         <img src="https://imart.ge/images/companies/1/STORAGE/%E1%83%A1%E1%83%90%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A2%E1%83%90%E1%83%A5%E1%83%A2%E1%83%9D-%E1%83%98%E1%83%9C%E1%83%A4%E1%83%9D%E1%83%A0%E1%83%9B%E1%83%90%E1%83%AA%E1%83%98%E1%83%90-%E1%83%90%E1%83%98%E1%83%9B%E1%83%90%E1%83%A0%E1%83%A2%E1%83%98-%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%9C%E1%83%94%E1%83%A2-%E1%83%9B%E1%83%90%E1%83%A6%E1%83%90%E1%83%96%E1%83%98%E1%83%90.jpg?1632601401875" 
         style="width: 1400px; height: auto;">
     </div>
 
-
-    <h3 class="contact-h3">ჩვენთან საკონტაქტოდ შეგიძლიათ გამოიყენოთ შემდეგი ფორმები:</h3>
+    <h3 class="contact-h3" data-translate="phone">ჩვენთან საკონტაქტოდ შეგიძლიათ გამოიყენოთ შემდეგი ფორმები:</h3>
 
     <h4 class="contact-h4">
         <ul class="star-list">
-            <li>სატელეფონო ცენტრი: ✆ 591-401-023 ✆ 591-401-029 ✆ 591-401-099</li>
+            <li data-translate="phone">სატელეფონო ცენტრი: ✆ 591-401-023 ✆ 591-401-029 ✆ 591-401-099</li>
             <li>Item 2</li>
-            <li>Facebook მესენჯერი:  <a href="https://www.facebook.com/usastoregeo" target="_blank">U.S.S Store • ამერიკული საწყობი</a></li>
-            <li>საკონტაქტო ელ ფოსტა: info@primeshop.ge</li>
+            <li data-translate="facebookMessenger">Facebook მესენჯერი: <a href="https://www.facebook.com/usastoregeo" target="_blank">U.S.S Store • ამერიკული საწყობი</a></li>
+            <li data-translate="email">საკონტაქტო ელ ფოსტა: info@primeshop.ge</li>
         </ul>
-        
     </h4>
 
-    <h3 class="contact-h3">შეტყობინების გამოგზავნა შეგიძლიათ სპეციალური საკომუნიკაციო ფორმის საშუალებითაც რეგისტრაციის შემდეგ</h3>
+    <h3 class="contact-h3" data-translate="messageTitle">შეტყობინების გამოგზავნა შეგიძლიათ სპეციალური საკომუნიკაციო ფორმის საშუალებითაც რეგისტრაციის შემდეგ</h3>
 
     <a href="./registration.html" class="cont-reg-button">
-        <button>რეგისტრაცია</button>
+        <button data-translate="registrationButton">რეგისტრაცია</button>
     </a>
 
-
-
+    <script src="./language.js"></script>
     <script src="./script.js" ></script>
 </body>
 </html>

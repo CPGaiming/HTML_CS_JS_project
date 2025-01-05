@@ -1,112 +1,78 @@
-document.getElementById("registerBtn").addEventListener("click", function (event) {
-    event.preventDefault(); // Prevent form submission
+document.getElementById("registerBtn").addEventListener("click", function(event) {
+    event.preventDefault();  // Prevent form submission
 
     // Get the values from the inputs
-    const formData = {
-        email: document.getElementById("emailInput").value.trim(),
-        password: document.getElementById("passwordInput").value.trim(),
-        confirmPassword: document.getElementById("confirmPasswordInput").value.trim(),
-        dob: document.getElementById("dobInput").value.trim(),
-        username: document.getElementById("usernameInput").value.trim(),
-        country: document.getElementById("countryInput").value.trim(),
-        city: document.getElementById("cityInput").value.trim(),
-        phone: document.getElementById("phoneInput").value.trim(),
-    };
+    const email = document.getElementById("emailInput").value;
+    const password = document.getElementById("passwordInput").value;
+    const confirmPassword = document.getElementById("confirmPasswordInput").value;
+    const dob = document.getElementById("dobInput").value;
+    const username = document.getElementById("usernameInput").value;
+    const country = document.getElementById("countryInput").value;
+    const city = document.getElementById("cityInput").value;
+    const phone = document.getElementById("phoneInput").value;
 
     // Clear previous error messages
-    document.querySelectorAll(".error-message").forEach((span) => {
+    document.querySelectorAll(".error-message").forEach(function(span) {
         span.textContent = "";
     });
 
-    // Validation rules
-    const validations = {
-        email: {
-            isValid: /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(formData.email),
-            errorMessage: "გთხოვთ შეიყვანოთ სწორი ელ.ფოსტა.",
-            errorId: "emailError",
-        },
-        password: {
-            isValid: formData.password.length >= 8,
-            errorMessage: "პაროლი უნდა იყოს მინიმუმ 8 სიმბოლო.",
-            errorId: "passwordError",
-        },
-        confirmPassword: {
-            isValid: formData.password === formData.confirmPassword,
-            errorMessage: "პაროლები არ ემთხვევა.",
-            errorId: "confirmPasswordError",
-        },
-        dob: {
-            isValid: formData.dob !== "",
-            errorMessage: "დაბადების თარიღი სავალდებულოა.",
-            errorId: "dobError",
-        },
-        username: {
-            isValid: formData.username.length >= 3,
-            errorMessage: "მომხმარებლის სახელი უნდა იყოს მინიმუმ 3 სიმბოლო.",
-            errorId: "usernameError",
-        },
-        country: {
-            isValid: formData.country !== "",
-            errorMessage: "ქვეყანა სავალდებულოა.",
-            errorId: "countryError",
-        },
-        city: {
-            isValid: formData.city !== "",
-            errorMessage: "ქალაქი სავალდებულოა.",
-            errorId: "cityError",
-        },
-        phone: {
-            isValid: /^[0-9]{9,15}$/.test(formData.phone),
-            errorMessage: "ტელეფონის ნომერი უნდა შეიცავდეს მხოლოდ ციფრებს (9-15 ციფრი).",
-            errorId: "phoneError",
-        },
-    };
-
-    // Perform validation and display error messages
-    let isFormValid = true;
-
-    for (const key in validations) {
-        const { isValid, errorMessage, errorId } = validations[key];
-        if (!isValid) {
-            document.getElementById(errorId).textContent = errorMessage;
-            isFormValid = false;
-        }
+    // Validate email format
+    const emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+    if (!emailPattern.test(email)) {
+        document.getElementById("emailError").textContent = "გთხოვთ შეიყვანოთ სწორი ელ.ფოსტა.";
+        return;
     }
 
-    // If all validations pass
-    if (isFormValid) {
-        alert("რეგისტრაცია წარმატებით დასრულდა!");
-        console.log("Form Data Submitted:", formData);
+    // Check if passwords match
+    if (password !== confirmPassword) {
+        document.getElementById("confirmPasswordError").textContent = "პაროლები არ ემთხვევა.";
+        return;
     }
+
+    // Check if all required fields are filled out
+    if (!email || !password || !confirmPassword || !dob || !username || !country || !city || !phone) {
+        if (!email) document.getElementById("emailError").textContent = "ელ.ფოსტა სავალდებულოა.";
+        if (!password) document.getElementById("passwordError").textContent = "პაროლი სავალდებულოა.";
+        if (!confirmPassword) document.getElementById("confirmPasswordError").textContent = "პაროლები არ ემთხვევა.";
+        if (!dob) document.getElementById("dobError").textContent = "რეგისტრაციის თარიღი სავალდებულოა.";
+        if (!username) document.getElementById("usernameError").textContent = "მომხმარებლის სახელი სავალდებულოა.";
+        if (!country) document.getElementById("countryError").textContent = "ქვეყანა სავალდებულოა.";
+        if (!city) document.getElementById("cityError").textContent = "ქალაქი სავალდებულოა.";
+        if (!phone) document.getElementById("phoneError").textContent = "ტელეფონის ნომერი სავალდებულოა.";
+        return;
+    }
+
+    // If all validations pass, submit the form (for now, just log data)
+    alert("Registration successful!");
+    console.log({
+        email, password, dob, username, country, city, phone
+    });
 });
 
-// Password strength checker
-document.getElementById("passwordInput").addEventListener("input", function () {
+
+// Password strength check function
+document.getElementById("passwordInput").addEventListener("input", function() {
     const password = this.value;
     const strengthText = document.getElementById("passwordStrength");
-
-    // Define strength criteria
-    const hasLowercase = /[a-z]/.test(password);
-    const hasUppercase = /[A-Z]/.test(password);
-    const hasNumbers = /[0-9]/.test(password);
-    const hasSpecialChars = /[!@#$%^&*(),.?":{}|<>]/.test(password);
-
-    // Determine password strength
+    
     let strength = "Weak";
     let color = "red";
+    
+    // Check if password contains only lowercase letters
+    const lowercaseCheck = /[a-z]/.test(password);
+    const uppercaseCheck = /[A-Z]/.test(password);
+    const numberCheck = /[0-9]/.test(password);
 
-    if (password.length >= 8 && hasLowercase && hasUppercase && hasNumbers && hasSpecialChars) {
-        strength = "Very Strong";
-        color = "green";
-    } else if (password.length >= 8 && hasLowercase && hasUppercase && hasNumbers) {
+    // Set strength based on conditions
+    if (lowercaseCheck && uppercaseCheck && numberCheck) {
         strength = "Strong";
-        color = "limegreen";
-    } else if (password.length >= 6 && hasLowercase && (hasUppercase || hasNumbers)) {
-        strength = "Moderate";
+        color = "green";
+    } else if (lowercaseCheck && uppercaseCheck) {
+        strength = "Normal";
         color = "orange";
     }
 
-    // Update password strength display
+    // Update the displayed strength
     strengthText.textContent = `Strength: ${strength}`;
     strengthText.style.color = color;
 });
