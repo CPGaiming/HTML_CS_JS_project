@@ -1,0 +1,109 @@
+{
+    "en": {
+      "title": "Delivery Conditions",
+      "header": {
+        "logo_alt": "Myamazon.ge Online Store",
+        "logo_title": "Myamazon.ge Online Store",
+        "search_placeholder": "Search Products",
+        "contact_numbers": [
+          "591-401-029",
+          "591-401-099",
+          "591-401-023",
+          "032 2 401 401"
+        ]
+      },
+      "menu": {
+        "home": "Home",
+        "contact": "Contact",
+        "info": "Information",
+        "how_to_buy": "How to Buy",
+        "delivery_conditions": "Delivery Conditions",
+        "warranty": "Warranty",
+        "registration": "Registration",
+        "authorization": "Authorization"
+      },
+      "main_heading": "Delivery Conditions",
+      "sub_headings": {
+        "delivery_service": "Miamazon's delivery service covers all of Georgia",
+        "in_tbilisi": "In Tbilisi, Delivery Cost",
+        "in_regions": "Delivery Cost in Regions",
+        "standard_delivery_rates": "Standard Transport Tariffs in Regions",
+        "delivery_time": "Delivery Time in Tbilisi and Regions",
+        "delivery_expenses": "Delivery Related Expenses"
+      },
+      "content": {
+        "in_tbilisi": [
+          "For products up to 50 GEL, the delivery cost is 5 GEL.",
+          "For products above 50 GEL, delivery is free."
+        ],
+        "in_regions": "In regions, the price depends on the product's quantity, volume, and weight (except for cases announced by the administration). The cost is determined individually, and the possibility of individual transport tariffs exists. If free delivery is indicated for a product, it will be delivered without extra cost across Georgia.",
+        "transport_tariffs": [
+          "Products up to 5kg - 10 GEL",
+          "Products up to 10kg - 14 GEL",
+          "Products up to 20kg - 22 GEL",
+          "Products up to 50kg - 40 GEL",
+          "Products up to 100kg - 60 GEL",
+          "For products over 100kg, consult with an operator."
+        ],
+        "delivery_time": "In Tbilisi, delivery occurs within 48 hours after order confirmation, and in regions, it takes 2-5 business days, depending on the region and product volume.",
+        "delivery_expenses": [
+          "A phone order confirmed by the operator is legally equivalent to an online order or any written form, and thus, all civil legal norms apply to such orders.",
+          "Please be aware that delivering your order involves significant human and physical resources, so please place your orders in a calm and sober state."
+        ]
+      }
+    },
+    "ka": {
+      "title": "მიწოდების პირობები",
+      "header": {
+        "logo_alt": "Myamazon.ge ინტერნეტ მაღაზია",
+        "logo_title": "Myamazon.ge ინტერნეტ მაღაზია",
+        "search_placeholder": "პროდუქციის ძებნა",
+        "contact_numbers": [
+          "591-401-029",
+          "591-401-099",
+          "591-401-023",
+          "032 2 401 401"
+        ]
+      },
+      "menu": {
+        "home": "მთავარი",
+        "contact": "კონტაქტი",
+        "info": "ძირითადი ინფორმაცია",
+        "how_to_buy": "როგორ შევიძინოთ",
+        "delivery_conditions": "მიწოდების პირობები",
+        "warranty": "გარანტია",
+        "registration": "რეგისტრაცია",
+        "authorization": "ავტორიზაცია"
+      },
+      "main_heading": "მიწოდების პირობები",
+      "sub_headings": {
+        "delivery_service": "მაიამაზონის მიწოდების სერვისი ფარავს მთელ საქართველოს",
+        "in_tbilisi": "თბილისში მიწოდების საფასური",
+        "in_regions": "რეგიონებში მიწოდების საფასური",
+        "standard_delivery_rates": "რეგიონებში ტრანსპორტირების სტანდარტული ტარიფები",
+        "delivery_time": "მიწოდების დრო თბილისში და რეგიონებში",
+        "delivery_expenses": "მიწოდებასთან დაკავშირებული ხარჯები"
+      },
+      "content": {
+        "in_tbilisi": [
+          "50-ლარამდე პროდუქტების მიწოდების საფასური 5 ლარია.",
+          "50-ლარს ზემოთ პროდუქტებზე მიწოდების სერვისი უფასოა."
+        ],
+        "in_regions": "რეგიონებში მიწოდების საფასი დამოკიდებულია პროდუქტის რაოდენობაზე, მოცულობასა და წონაზე (ადმინისტრაციის მიერ გამოცხადებული გამონაკლისების გარდა). ფასი დგინდება ინდივიდუალურად და შესაძლებელია ინდივიდუალური ტრანსპორტირების ტარიფის შედგენაც. თუ პროდუქტის აღწერაში მითითებულია, რომ მიწოდება უფასოა, კურიერი ნივთს დამატებითი ღირებულების გარეშე მოგაწვდით.",
+        "transport_tariffs": [
+          "5 კილოგრამამდე პროდუქტები - 10 ლარი",
+          "10 კილოგრამამდე პროდუქტები - 14 ლარი",
+          "20 კილოგრამამდე პროდუქტები - 22 ლარი",
+          "50 კილოგრამამდე პროდუქტები - 40 ლარი",
+          "100 კილოგრამამდე პროდუქტები - 60 ლარი",
+          "100 კილოგრამზე მეტი შეათანხმეთ ოპერატორთან"
+        ],
+        "delivery_time": "თბილისში მიწოდება ხდება შეკვეთის დადასტურებიდან 48 საათში, ხოლო რეგიონებში 2-5 სამუშაო დღეში, დამოკიდებულია რეგიონსა და პროდუქტის მოცულობაზე.",
+        "delivery_expenses": [
+          "ტელეფონით მიღებულ და დადასტურებულ შეკვეთას თანაბარი იურიდიული ძალა აქვს, როგორც ინტერნეტით მიღებულ შეკვეთას.",
+          "გთხოვთ გაითვალისწინოთ, რომ თითოეული შეკვეთის მომარაგებასა და მოწოდებაზე იხარჯება დიდი რესურსი, ამიტომ გთხოვთ შეკვეთა განათავსოთ საღ და ფხიზელ მდგომარეობაში."
+        ]
+      }
+    }
+  }
+  

@@ -1,0 +1,27 @@
+{
+    "index": {
+        "en": {
+            "searchPlaceholder": "Search for products",
+            "searchButton": "Search",
+            "bannerTitle": "Seasonal Christmas Sales!",
+            "bannerText": "Everything on discount now!",
+            "product1": { "name": "Christmas Tree", "price": "20% Off" },
+            "product2": { "name": "Snowy Tree", "price": "25% Off" },
+            "product3": { "name": "Decorated Tree", "price": "33% Off" },
+            "product4": { "name": "Festive Tree", "price": "39% Off" }
+        },
+        "ka": {
+            "searchPlaceholder": "პროდუქციის ძებნა",
+            "searchButton": "ძიება",
+            "bannerTitle": "საშობაო ფასდაკლებები!",
+            "bannerText": "ყველაფერი ფასდაკლებით!",
+            "product1": { "name": "ნაძვის ხე", "price": "20% ფასდაკლება" },
+            "product2": { "name": "თოვლიანი ხე", "price": "25% ფასდაკლება" },
+            "product3": { "name": "დეკორირებული ხე", "price": "33% ფასდაკლება" },
+            "product4": { "name": "სადღესასწაულო ხე", "price": "39% ფასდაკლება" }
+        }
+    }
+
+}
+
+

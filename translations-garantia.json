@@ -1,0 +1,61 @@
+{
+    "en": {
+      "header": {
+        "searchPlaceholder": "Search for products",
+        "contactInfo": ["591-401-029", "591-401-099", "591-401-023", "032 2 401 401"]
+      },
+      "menu": {
+        "home": "Home",
+        "contact": "Contact",
+        "info": "Basic Information",
+        "howToBuy": "How to Buy",
+        "deliveryTerms": "Delivery Terms",
+        "warranty": "Warranty",
+        "registration": "Registration",
+        "authorization": "Authorization"
+      },
+      "title": "Warranty, Exchange, and Return",
+      "content": {
+        "intro": "When purchasing an item from the electronics category, its serial number is linked to the customer's invoice and electronically registered. Upon request, a printed warranty voucher may be provided, though electronic vouchers are mainly used.",
+        "commercialWarranty": {
+          "header": "Commercial Warranty:",
+          "content": "A commercial warranty implies additional obligations by the seller or manufacturer (the warranty issuer) towards the customer, beyond the statutory warranty, to repair, replace, or service the product free of charge."
+        },
+        "returnAndExchange": {
+          "header": "Return and Exchange of Products:",
+          "statutoryWarranty": "Consumers have the right to use statutory warranty conditions for the products purchased, within 2 years of delivery.",
+          "returnProcedure": "The customer can return the product within 14 calendar days after receiving it, with the company required to refund the purchase price within 14 calendar days of receiving the return notice."
+        }
+      }
+    },
+    "ka": {
+      "header": {
+        "searchPlaceholder": "პროდუქციის ძებნა",
+        "contactInfo": ["591-401-029", "591-401-099", "591-401-023", "032 2 401 401"]
+      },
+      "menu": {
+        "home": "მთავარი",
+        "contact": "კონტაქტი",
+        "info": "ძირითადი ინფორმაცია",
+        "howToBuy": "როგორ შევიძინოთ",
+        "deliveryTerms": "მიწოდების პირობები",
+        "warranty": "გარანტია",
+        "registration": "რეგისტრაცია",
+        "authorization": "ავტორიზაცია"
+      },
+      "title": "გარანტია, შეცვლა და უკან დაბრუნება",
+      "content": {
+        "intro": "ტექნიკის კატეგორიიდან ნივთის შეძენისას, მისი სერიული ნომერი ებმება მომხმარებლის ინვოისს და ავღრიცხავთ ელექტრონულად. მოთხოვნის შემთხვევაში შესაძლებელია საგარანტიო ტალონის ბეჭდური სახით მიწოდება, თუმცა ძირითადად ვიყენებთ ელექტრონულ ტალონებს.",
+        "commercialWarranty": {
+          "header": "კომერციული გარანტია :",
+          "content": "კომერციული გარანტია გულისხმობს, მოვაჭრის ან მწარმოებლის (გარანტიის გამცემის) მიერ, კანონისმიერი გარანტიის (ხელშეკრულებასთან შესაბამისობის უზრუნველყოფის ვალდებულების) გარდა, მომხამრებლის სასარგებლოდ დამატებით და უსასყიდლოდ ნაკისრი გადახდილი ფასის ანაზღაურების საქონლის შეცვლის, შეკეთების ან მომსახურების სხვა ვალდებულებებს."
+        },
+        "returnAndExchange": {
+          "header": "პროდუქტის უკან დაბრუნება და შეცვლა:",
+          "statutoryWarranty": "მომხმარებელს უფლება აქვს, ისარგებლოს კანონისმიერი გარანტიით გათვალისწინებული უფლებებით, საქონლის მისთვის გადაცემიდან 2 წლის განმავლობაში.",
+          "returnProcedure": "მომხმარებელს უფლება აქვს ნივთის ჩაბარებიდან 14 კალენდარული დღის განმავლობაში დააფიქსიროს მოთხოვნა შეძენილი ნივთის უკან დაბრუნების თაობაზე."
+        }
+      }
+    }
+  }
+  

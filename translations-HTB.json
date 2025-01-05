@@ -1,0 +1,151 @@
+{
+    "en": {
+      "title": "Order Payment",
+      "header": {
+        "searchPlaceholder": "Search Products",
+        "searchButton": "Search",
+        "contactInfo": [
+          "591-401-029",
+          "591-401-099",
+          "591-401-023",
+          "032 2 401 401"
+        ]
+      },
+      "menu": [
+        {"link": "./index.html", "text": "Home"},
+        {"link": "./contact.html", "text": "Contact"},
+        {"link": "./info.html", "text": "General Information"},
+        {"link": "./HowToBuy.html", "text": "How to Buy"},
+        {"link": "./pirobebi.html", "text": "Delivery Terms"},
+        {"link": "./garantia.html", "text": "Warranty"},
+        {"link": "./registration.html", "text": "Registration"},
+        {"link": "./authorisation.html", "text": "Authorization"}
+      ],
+      "h1": "Order Payment",
+      "h3s": [
+        {
+          "title": "How to Buy?",
+          "content": [
+            "You can place online orders on Myamazon without visiting a bank branch or store. After selecting a product, you can use the following payment methods:"
+          ],
+          "paymentMethods": [
+            "Payment to courier",
+            "Payment by VISA/MASTERCARD card",
+            "TBC Bank online installment",
+            "Bank of Georgia online installment",
+            "Credo Bank online installment",
+            "Crystal Bank online installment",
+            "Space NeoBank online installment"
+          ]
+        },
+        {
+          "title": "How to Place an Order?",
+          "content": [
+            "There are several ways to place an order:"
+          ],
+          "orderMethods": [
+            "Add product to the cart and place the order from the cart",
+            "Quick order (only with name and surname)",
+            "Buy with one click",
+            "Use the 'Call me' button",
+            "Write in the site's chat window",
+            "Write on Facebook Messenger",
+            "Call the contact center"
+          ]
+        },
+        {
+          "title": "What Happens After the Order is Recorded?",
+          "content": [
+            "After recording the order, our operator will contact you via the provided phone number to confirm the authenticity of your information and activate the order after confirmation."
+          ]
+        },
+        {
+          "title": "How Soon Will I Receive the Ordered Product?",
+          "content": [
+            "The ordered product will be delivered to Tbilisi within 48 hours after confirmation (with certain exceptions). For regions, delivery will be within 2-5 working days, depending on the region and courier schedules."
+          ]
+        },
+        {
+          "title": "Am I Insured?",
+          "content": [
+            "Myamazon's structure is based on social responsibility, ensuring that you are 100% guaranteed to receive quality and safe products. If the product is damaged during delivery, it will be replaced with a new one."
+          ]
+        }
+      ]
+    },
+    "ka": {
+      "title": "შეკვეთა ანგარიშსწორება",
+      "header": {
+        "searchPlaceholder": "პროდუქციის ძებნა",
+        "searchButton": "Search",
+        "contactInfo": [
+          "591-401-029",
+          "591-401-099",
+          "591-401-023",
+          "032 2 401 401"
+        ]
+      },
+      "menu": [
+        {"link": "./index.html", "text": "მთავარი"},
+        {"link": "./contact.html", "text": "კონტაქტი"},
+        {"link": "./info.html", "text": "ძირითადი ინფორმაცია"},
+        {"link": "./HowToBuy.html", "text": "როგორ შევიძინოთ"},
+        {"link": "./pirobebi.html", "text": "მიწოდების პირობები"},
+        {"link": "./garantia.html", "text": "გარანტია"},
+        {"link": "./registration.html", "text": "რეგისტრაცია"},
+        {"link": "./authorisation.html", "text": "ავტორიზაცია"}
+      ],
+      "h1": "შეკვეთა ანგარიშსწორება",
+      "h3s": [
+        {
+          "title": "როგორ შევიძინოთ?",
+          "content": [
+            "მაიამაზონზე ონლაინ შეკვეთების განხორციელება შეგიძლიათ, ბანკის ფილიალისა და მაღაზიაში მისვლის გარეშე. საიტზე განთავსებულ პროდუქციაზე მოქმედებს ადგილზე მიწოდების სერვისი საქართველოს მასშტაბით, პროდუქციის შერჩევის შემდეგ შეგიძლიათ გამოიყენოთ შემდეგი ტიპის გადახდის არხები:"
+          ],
+          "paymentMethods": [
+            "გადახდა კურიერთან",
+            "VISA/MASTERCARD ბარათით გადახდა",
+            "თიბისი ბანკის ონლაინ განვადება",
+            "საქართველოს ბანკის ონლაინ განვადება",
+            "კრედო ბანკის ონლაინ განვადება",
+            "კრისტალ ბანკის ონლაინ განვადება",
+            "სფეის ნეობანკის ონლაინ განვადება"
+          ]
+        },
+        {
+          "title": "როგორ უნდა გავაფორმო შეკვეთა?",
+          "content": [
+            "შეკვეთის გაფორმების რამოდენიმე გზა არსებობს:"
+          ],
+          "orderMethods": [
+            "პროდუქტის კალათაში დამატება და კალათიდან შეკვეთის განხორციელება",
+            "მარტივი შეკვეთა (მხოლოდ სახელითა და გვარით)",
+            "1 წკაპით შეძენა",
+            "\"გადმომირეკე\" ღილაკის გამოყენება",
+            "საიტის ჩატის ფანჯარაში მოწერა",
+            "Facebook მესენჯერში მოწერა",
+            "სატელეფონო ცენტრში დარეკვით"
+          ]
+        },
+        {
+          "title": "რა ხდება შეკვეთის დაფიქსირების შემდეგ?",
+          "content": [
+            "შეკვეთის დაფიქსირების შემდეგ, თქვენს მიერ დაფიქსირებულ საკონტაქტო ტელეფონის ნომერზე დაგიკავშირდებათ ჩვენი ოპერატორი და კიდევ ერთხელ დააზუსტებს თქვენს მიერ შეყვანილი ინფორმაციის ავთენტურობას და დადასტურების შემდეგ გაგიაქტიურდებათ შეკვეთა."
+          ]
+        },
+        {
+          "title": "რამდენ ხანში მივიღებ შეკვეთილ პროდუქციას?",
+          "content": [
+            "შეკვეთილი პროდუქცია თბილისში მოგეწოდებათ დადასტურებიდან მომდევნო 48 საათის განმავლობაში, ხოლო რეგიონებში დადასტურებიდან 2-5 სამუშაო დღის განმავლობაში."
+          ]
+        },
+        {
+          "title": "ვარ თუ არა დაზღვეული?",
+          "content": [
+            "მაიამაზონის მთლიანი სტრუქტურა აგებულია სოციალურ პასუხიმსგებლობებზე, შესაბამისად შეკვეთის გაფორმებისას 100%-ით დაზღვეული ხართ, რომ მიიღებთ ხარისხიან და უვნებელ პროდუქციას."
+          ]
+        }
+      ]
+    }
+  }
+  

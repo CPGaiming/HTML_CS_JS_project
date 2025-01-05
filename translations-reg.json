@@ -1,0 +1,93 @@
+{
+    "en": {
+      "title": "Registration",
+      "header": {
+        "logoAlt": "Myamazon.ge Online Store",
+        "searchPlaceholder": "Search for products",
+        "searchButton": "Search",
+        "contactInfo": [
+          "591-401-029",
+          "591-401-099",
+          "591-401-023",
+          "032 2 401 401"
+        ]
+      },
+      "menu": {
+        "home": "Home",
+        "contact": "Contact",
+        "info": "General Information",
+        "howToBuy": "How to Buy",
+        "deliveryTerms": "Delivery Terms",
+        "warranty": "Warranty",
+        "registration": "Registration",
+        "authorization": "Authorization"
+      },
+      "form": {
+        "email": "Email *",
+        "password": "Password *",
+        "confirmPassword": "Confirm Password *",
+        "dob": "Registration Date *",
+        "username": "Username *",
+        "country": "Country *",
+        "city": "City *",
+        "phone": "Phone Number *",
+        "registerButton": "Register"
+      },
+      "errorMessages": {
+        "emailError": "Invalid email address",
+        "passwordStrength": "Password must contain at least 8 characters, including uppercase, lowercase, and numbers",
+        "confirmPasswordError": "Passwords do not match",
+        "dobError": "Please select a valid date of birth",
+        "usernameError": "Username cannot be empty",
+        "countryError": "Country cannot be empty",
+        "cityError": "City cannot be empty",
+        "phoneError": "Invalid phone number"
+      }
+    },
+    "ka": {
+      "title": "რეგისტრაცია",
+      "header": {
+        "logoAlt": "Myamazon.ge ინტერნეტ მაღაზია",
+        "searchPlaceholder": "პროდუქციის ძებნა",
+        "searchButton": "ძებნა",
+        "contactInfo": [
+          "591-401-029",
+          "591-401-099",
+          "591-401-023",
+          "032 2 401 401"
+        ]
+      },
+      "menu": {
+        "home": "მთავარი",
+        "contact": "კონტაქტი",
+        "info": "ძირითადი ინფორმაცია",
+        "howToBuy": "როგორ შევიძინოთ",
+        "deliveryTerms": "მიწოდების პირობები",
+        "warranty": "გარანტია",
+        "registration": "რეგისტრაცია",
+        "authorization": "ავტორიზაცია"
+      },
+      "form": {
+        "email": "ელ.ფოსტა *",
+        "password": "პაროლი *",
+        "confirmPassword": "დაადასტურეთ პაროლი *",
+        "dob": "რეგისტრაციის თარიღი *",
+        "username": "მომხმარებლის სახელი *",
+        "country": "ქვეყანა *",
+        "city": "ქალაქი *",
+        "phone": "მობილურის ნომერი *",
+        "registerButton": "რეგისტრაცია"
+      },
+      "errorMessages": {
+        "emailError": "არასწორი ელ.ფოსტა",
+        "passwordStrength": "პაროლი უნდა შეიცავდეს მინიმუმ 8 სიმბოლოს, მათ შორის დიდი და პატარა ასოები და ციფრები",
+        "confirmPasswordError": "პაროლები არ ემთხვევა",
+        "dobError": "გთხოვთ აირჩიოთ სწორი დაბადების თარიღი",
+        "usernameError": "მომხმარებლის სახელი არ შეიძლება იყოს ცარიელი",
+        "countryError": "ქვეყანა არ შეიძლება იყოს ცარიელი",
+        "cityError": "ქალაქი არ შეიძლება იყოს ცარიელი",
+        "phoneError": "არასწორი მობილურის ნომერი"
+      }
+    }
+  }
+  
