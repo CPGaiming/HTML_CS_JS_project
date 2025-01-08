@@ -1,142 +1,56 @@
 {
-    "title": {
-      "en": "Basic Information",
-      "ka": "ძირითადი ინფორმაცია"
+  "info": {
+    "en": {
+      "title": "Basic Information",
+      "searchPlaceholder": "Search for products",
+      "searchButton": "Search",
+      "homeLink": "Home",
+      "contactLink": "Contact",
+      "infoLink": "Basic Information",
+      "howToBuyLink": "How to Buy",
+      "deliveryLink": "Delivery Terms",
+      "warrantyLink": "Warranty",
+      "registrationLink": "Registration",
+      "authorizationLink": "Authorization",
+      "infoTitle": "Basic Information",
+      "companyDescription": "Primeshop.ge - Online Store",
+      "companyHistory": "Primeshop.ge is an international online store operating in Georgia since 2014. We offer a range of payment options (cash on delivery, VISA/MASTERCARD, installment plans with leading banks in Georgia), and our delivery network covers not only Georgia but also other countries. All products come with official warranty services, and we offer regular discounts and promotions for existing customers.",
+      "featuresList": [
+        "Delivery throughout Georgia",
+        "Products available in our warehouse",
+        "Low prices",
+        "Immediate dispatch after purchase confirmation",
+        "We operate every day",
+        "Fixed prices for installment purchases"
+      ],
+      "customerBenefit": "Thus, our customers get products at the lowest price in the shortest time",
+      "corporateService": "Primeshop.ge also offers corporate services. You can purchase equipment for commercial purposes. Contact us, and our team will help you make the right choice for your business."
     },
-    "header": {
-      "logo": {
-        "alt": {
-          "en": "Myamazon.ge Online Store",
-          "ka": "Myamazon.ge ინტერნეტ მაღაზია"
-        },
-        "title": {
-          "en": "Myamazon.ge Online Store",
-          "ka": "Myamazon.ge ინტერნეტ მაღაზია"
-        }
-      },
-      "search": {
-        "placeholder": {
-          "en": "Search products",
-          "ka": "პროდუქციის ძებნა"
-        },
-        "button": {
-          "en": "Search",
-          "ka": "ძებნა"
-        }
-      },
-      "contact_info": [
-        "591-401-029",
-        "591-401-099",
-        "591-401-023",
-        "032 2 401 401"
-      ]
-    },
-    "menu": {
-      "items": [
-        {
-          "text": {
-            "en": "Home",
-            "ka": "მთავარი"
-          },
-          "link": "./index.html"
-        },
-        {
-          "text": {
-            "en": "Contact",
-            "ka": "კონტაქტი"
-          },
-          "link": "./contact.html"
-        },
-        {
-          "text": {
-            "en": "Basic Information",
-            "ka": "ძირითადი ინფორმაცია"
-          },
-          "link": "./info.html"
-        },
-        {
-          "text": {
-            "en": "How to Buy",
-            "ka": "როგორ შევიძინოთ"
-          },
-          "link": "./HowToBuy.html"
-        },
-        {
-          "text": {
-            "en": "Delivery Conditions",
-            "ka": "მიწოდების პირობები"
-          },
-          "link": "./pirobebi.html"
-        },
-        {
-          "text": {
-            "en": "Warranty",
-            "ka": "გარანტია"
-          },
-          "link": "./garantia.html"
-        },
-        {
-          "text": {
-            "en": "Registration",
-            "ka": "რეგისტრაცია"
-          },
-          "link": ".//registration.html"
-        },
-        {
-          "text": {
-            "en": "Authorization",
-            "ka": "ავტორიზაცია"
-          },
-          "link": "./authorisation.html"
-        }
-      ]
-    },
-    "content": {
-      "heading": {
-        "en": "Basic Information",
-        "ka": "ძირითადი ინფორმაცია"
-      },
-      "image": {
-        "src": "https://primeshop.ge/images/vivashop_demo_pages/about_us.jpg",
-        "style": "width: 1400px; height: auto;"
-      },
-      "intro": {
-        "text": {
-          "en": "Primeshop.ge is an international online store that has been successfully operating in the Georgian market since 2014. We offer a wide range of over 5 million product names. Our main advantage is that we offer convenient payment methods (cash on delivery, VISA/MASTERCARD payments, installment payments with leading banks in Georgia). Additionally, we provide a delivery service that covers not only Georgia but also other countries worldwide in a short time. All products come with official warranty service, delivered straight to your door or office. We offer permanent discounts for existing customers on future purchases, a point accumulation system, and regularly updated promotional offers.",
-          "ka": "Primeshop.ge არის საერთაშორისო ინტერნეტ მაღაზია, რომელიც საქართველოს ბაზარზე 2014 წლიდან წარმატებით ფუნქციონირებს. ჩვენს არსენალში 5 მილიონამდე დასახელების პროდუქტია, ჩვენი მთავარი უპირატესობა კი ისაა, რომ მომხმარებელს ვთავაზობთ გადახდის მოხერხებულ ფორმებს (გადახდა მიტანისას, VISA/MASTERCARD-ბარათით გადახდა, განვადება საქართელოს წამყვან ბანკებში), გარდა ამისა აღსანიშნავია რომ მიწოდების არეალი ფარავს არამარტო საქართველოს, არამედ მსოფლიოს სხვადასხვა ქვეყანას უმოკლედ ვადებში, ხოლო თითოეულ ნივთზე ვრცელდება ოფიციალური საგარანტიო მომსახურება სახლიდან და ოფისიდან გაუსვლელად! არსებული კლიენტებს გთავაზობთ მუდმივ ფასდაკლებას სამომავლო შენაძენებზე, ქულების დაგროვებით სისტემასა და მუდმივად განახლებად სააქციო შემოთავაზებებს."
-        }
-      },
-      "list": {
-        "en": [
-          "Delivery across Georgia",
-          "Product stock in our warehouse",
-          "Low prices",
-          "Instant shipment of products upon confirmation of purchase",
-          "We work every day",
-          "Fixed price for purchases on installment"
-        ],
-        "ka": [
-          "მიწოდება საქართველოს მასშტაბით",
-          "პროდუქციის მარაგი ჩვენს საწყობში",
-          "დაბალი ფასები",
-          "პროდუქციის მომენტალური გაგზავნა შენაძენის დადასტურებისთანავე",
-          "ვმუშაობთ ყოველდღე",
-          "შენაძენის უცვლელი ფასი განვადების დროს"
-        ]
-      },
-      "conclusion": {
-        "text": {
-          "en": "Thus, our customers purchase products at the lowest prices in the shortest time possible.",
-          "ka": "ამრიგად, ჩვენი მომხმარებლები იძენენ საქონელს ყველაზე დაბალ ფასად უმოკლეს დროში"
-        }
-      },
-      "corporate_service": {
-        "text": {
-          "en": "Primeshop.ge also offers corporate services, and you can purchase equipment for commercial purposes. Contact us and our team will assist you in making the right choice for your business.",
-          "ka": "Primeshop.ge გთავაზობთ კორპორატიულ მომსახურებასაც, ჩვენთან შეგიძლიათ შეიძინოთ ტექნიკა კომერციული მიზნებისთვისაც, დაგვიკავშირდით და ჩვენი გუნდი დაგეხმარებათ თქვენი ბიზნესისათვის სწორი არჩევანის გაკეთებაში."
-        }
-      }
-    },
-    "script": "./script.js"
+    "ka": {
+      "title": "ძირითადი ინფორმაცია",
+      "searchPlaceholder": "პროდუქციის ძებნა",
+      "searchButton": "Search",
+      "homeLink": "მთავარი",
+      "contactLink": "კონტაქტი",
+      "infoLink": "ძირითადი ინფორმაცია",
+      "howToBuyLink": "როგორ შევიძინოთ",
+      "deliveryLink": "მიწოდების პირობები",
+      "warrantyLink": "გარანტია",
+      "registrationLink": "რეგისტრაცია",
+      "authorizationLink": "ავტორიზაცია",
+      "infoTitle": "ძირითადი ინფორმაცია",
+      "companyDescription": "Primeshop.ge - ინტერნეტ მაღაზია",
+      "companyHistory": "Primeshop.ge არის საერთაშორისო ინტერნეტ მაღაზია, რომელიც საქართველოში წარმატებით ფუნქციონირებს 2014 წლიდან. ვთავაზობთ სხვადასხვა გადახდის ვარიანტებს (გადახდა მიტანისას, VISA/MASTERCARD, განვადება წამყვან ბანკებთან), ჩვენი მიწოდების არეალი არ მოიცავს მხოლოდ საქართველოს, არამედ სხვა ქვეყნებსაც. ყველა პროდუქტი სარგებლობს ოფიციალური გარანტიით, ხოლო რეგულარული ფასდაკლებები და შეთავაზებები გვაქვს ჩვენს მუდმივ კლიენტებზე.",
+      "featuresList": [
+        "მიწოდება საქართველოს მასშტაბით",
+        "პროდუქციის მარაგი ჩვენს საწყობში",
+        "დაბალი ფასები",
+        "პროდუქციის მომენტალური გაგზავნა შენაძენის დადასტურებისთანავე",
+        "ვმუშაობთ ყოველდღე",
+        "შენაძენის უცვლელი ფასი განვადების დროს"
+      ],
+      "customerBenefit": "ამრიგად, ჩვენი მომხმარებლები იღებენ საქონელს ყველაზე დაბალ ფასად უმოკლეს დროში",
+      "corporateService": "Primeshop.ge გთავაზობთ კორპორატიულ მომსახურებასაც, ჩვენთან შეგიძლიათ შეიძინოთ ტექნიკა კომერციული მიზნებისთვის. დაგვიკავშირდით და ჩვენი გუნდი დაგეხმარებათ თქვენი ბიზნესისთვის სწორი არჩევანის გაკეთებაში."
+    }
   }
-  
+}
