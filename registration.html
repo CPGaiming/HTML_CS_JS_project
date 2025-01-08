@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>registration</title>
+    <title data-translate="registrationTitle">registration</title>
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
     <header>
         <div class="logo">
-            <img class="ty-pict  ty-logo-container__image cm-image" id="det_img_1182056267" 
+            <img class="ty-pict ty-logo-container__image cm-image" id="det_img_1182056267" 
             src="https://primeshop.ge/images/logos/9/PRIMESHOP-LOGO1.png" width="280" height="72" 
-            alt="Myamazon.ge ინტერნეტ მაღაზია" title="Myamazon.ge ინტერნეტ მაღაზია">
+            alt="Myamazon.ge" title="Myamazon.ge">
         </div>
         <div class="search-bar">
-            <input type="text" placeholder="პროდუქციის ძებნა">
-            <button>Search</button>
+            <input type="text" id="searchInput" placeholder="" data-translate="searchPlaceholder">
+            <button id="searchBtn" data-translate="searchBtn">Search</button>
         </div>
 
         <div class="contact-info">
@@ -25,81 +25,77 @@
             <span>032 2 401 401</span>
         </div>
 
-        <select id="languageSelect" onchange="toggleLanguage()" value="ka">
+        <select id="languageSelect" onchange="toggleLanguage()">
             <option value="en">English</option>
             <option value="ka" selected>Georgian</option>
         </select>
-
     </header>
 
     <div class="new-menu">
         <ul>
-            <li><a href="./index.html">მთავარი</a></li>
-            <li><a href="./contact.html">კონტაქტი</a></li>
-            <li><a href="./info.html">ძირითადი ინფორმაცია</a></li>
-            <li><a href="./HowToBuy.html">როგორ შევიძინოთ</a></li>
-            <li><a href="./pirobebi.html">მიწოდების პირობები</a></li>
-            <li><a href="./garantia.html">გარანტია</a></li>
-            <li><a href=".//registration.html">რეგისტრაცია</a></li>
-            <li><a href="./authorisation.html">ავტორიზაცია</a></li>
-
+            <li><a href="./index.html" id="homeLink" data-translate="homeLink">მთავარი</a></li>
+            <li><a href="./contact.html" id="contactLink" data-translate="contactLink">კონტაქტი</a></li>
+            <li><a href="./info.html" id="infoLink" data-translate="infoLink">ძირითადი ინფორმაცია</a></li>
+            <li><a href="./HowToBuy.html" id="howToBuyLink" data-translate="howToBuyLink">როგორ შევიძინოთ</a></li>
+            <li><a href="./pirobebi.html" id="deliveryLink" data-translate="deliveryLink">მიწოდების პირობები</a></li>
+            <li><a href="./garantia.html" id="warrantyLink" data-translate="warrantyLink">გარანტია</a></li>
+            <li><a href="./registration.html" id="registrationLink" data-translate="registrationLink">რეგისტრაცია</a></li>
+            <li><a href="./authorisation.html" id="authorizationLink" data-translate="authorizationLink">ავტორიზაცია</a></li>
         </ul>
     </div>
 
+    <h3 class="reg-form-h3" id="emailLabel" data-translate="emailLabel">ელ.ფოსტა *</h3>
+<input type="text" id="emailInput" class="reg-form-input">
+<span id="emailError" class="error-message"></span>
 
-    <h3 class="reg-form-h3" id="email">ელ.ფოსტა *</h3>
-    <input type="text" id="emailInput" class="reg-form-input">
-    <span id="emailError" class="error-message"></span> <!-- Error message for email -->
+<br><br>
 
-    <br> <br>
+<h3 class="reg-form-h3" id="passwordLabel" data-translate="passwordLabel">პაროლი</h3>
+<input type="password" id="passwordInput" class="reg-form-input">
+<span id="passwordStrength" class="password-strength"></span>
 
-    <h3 class="reg-form-h3">პაროლი *</h3>
-    <input type="password" id="passwordInput" class="reg-form-input">
-    <span id="passwordStrength" class="password-strength"></span> <!-- Password strength indicator -->
+<br><br>
 
-    <br> <br>
+<h3 class="reg-form-h3" id="confirmPasswordLabel" data-translate="confirmPasswordLabel">დაადასტურეთ პაროლი</h3>
+<input type="password" id="confirmPasswordInput" class="reg-form-input">
+<span id="confirmPasswordError" class="error-message"></span>
 
+<br><br>
 
-    <h3 class="reg-form-h3">დაადასტურეთ პაროლი *</h3> 
-    <input type="password" id="confirmPasswordInput" class="reg-form-input">
-    <span id="confirmPasswordError" class="error-message"></span> <!-- Error message for confirm password -->
+<h3 class="reg-form-h3" id="dobLabel" data-translate="dobLabel">რეგისტრაციის თარიღი</h3>
+<input type="date" id="dobInput" class="reg-form-input">
+<span id="dobError" class="error-message"></span>
 
-    <br> <br>
+<br><br>
 
-    <h3 class="reg-form-h3">რეგისტრაციის თარიღი *</h3> 
-    <input type="date" id="dobInput" class="reg-form-input">
-    <span id="dobError" class="error-message"></span> <!-- Error message for date of birth -->
+<h3 class="reg-form-h3" id="usernameLabel" data-translate="usernameLabel">მომხმარებლის სახელი</h3>
+<input type="text" id="usernameInput" class="reg-form-input">
+<span id="usernameError" class="error-message"></span>
 
-    <br> <br>
+<br><br>
 
-    <h3 class="reg-form-h3">მომხმარებლის სახელი *</h3> 
-    <input type="text" id="usernameInput" class="reg-form-input">
-    <span id="usernameError" class="error-message"></span> <!-- Error message for username -->
+<h3 class="reg-form-h3" id="countryLabel" data-translate="countryLabel">ქვეყანა</h3>
+<input type="text" id="countryInput" class="reg-form-input">
+<span id="countryError" class="error-message"></span>
 
-    <br> <br>
+<br><br>
 
-    <h3 class="reg-form-h3">ქვეყანა *</h3> 
-    <input type="text" id="countryInput" class="reg-form-input">
-    <span id="countryError" class="error-message"></span> <!-- Error message for country -->
+<h3 class="reg-form-h3" id="cityLabel" data-translate="cityLabel">ქალაქი</h3>
+<input type="text" id="cityInput" class="reg-form-input">
+<span id="cityError" class="error-message"></span>
 
-    <br> <br>
-    
-    <h3 class="reg-form-h3">ქალაქი *</h3> 
-    <input type="text" id="cityInput" class="reg-form-input">
-    <span id="cityError" class="error-message"></span> <!-- Error message for city -->
+<br><br>
 
-    <br> <br>
+<h3 class="reg-form-h3" id="phoneLabel" data-translate="phoneLabel">ტელეფონის ნომერი</h3>
+<input type="number" id="phoneInput" class="reg-form-input">
+<span id="phoneError" class="error-message"></span>
 
-    <h3 class="reg-form-h3">მობილურის ნომერი *</h3> 
-    <input type="number" id="phoneInput" class="reg-form-input">
-    <span id="phoneError" class="error-message"></span> <!-- Error message for phone -->
+<br><br>
 
-    <br> <br>
-
-    <button class="reg-button" id="registerBtn">register</button>
+<button class="reg-button" id="registerBtn" data-translate="registerBtn">sign up</button>
 
 
     <script src="./language.js"></script>
-    <script src="./script.js" ></script>
+    <script src="./script.js"></script>
 </body>
 </html>

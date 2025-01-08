@@ -1,6 +1,14 @@
 {
   "contact": {
     "en": {
+      "homeLink": "Home",
+      "contactLink": "Contact",
+      "infoLink": "Info",
+      "howToBuyLink": "How to Buy",
+      "deliveryLink": "Delivery Terms",
+      "warrantyLink": "Warranty",
+      "registrationLink": "Registration",
+      "authorizationLink": "Authorization",
       "contactTitle": "Contact",
       "phone": "Phone Center: ✆ 591-401-023 ✆ 591-401-029 ✆ 591-401-099",
       "facebookMessenger": "Facebook Messenger: ",
@@ -9,6 +17,14 @@
       "registrationButton": "Registration"
     },
     "ka": {
+      "homeLink": "მთავარი",
+      "contactLink": "კონტაქტი",
+      "infoLink": "ძირითადი ინფორმაცია",
+      "howToBuyLink": "როგორ შევიძინოთ",
+      "deliveryLink": "მიწოდების პირობები",
+      "warrantyLink": "გარანტია",
+      "registrationLink": "რეგისტრაცია",
+      "authorizationLink": "ავტორიზაცია",
       "contactTitle": "კონტაქტი",
       "phone": "სატელეფონო ცენტრი: ✆ 591-401-023 ✆ 591-401-029 ✆ 591-401-099",
       "facebookMessenger": "Facebook მესენჯერი: ",
