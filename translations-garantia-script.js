@@ -136,7 +136,7 @@ const translations = {
     }
   };
   
-  // Function to change language
+
   function changeLanguage(lang) {
     const elements = document.querySelectorAll('[data-translate]');
     
@@ -147,16 +147,16 @@ const translations = {
       }
     });
   
-    // Change the page title as well
+
     document.title = translations[lang].title;
   }
   
-  // Event listener for the language select dropdown
+
   document.getElementById('languageSelect').addEventListener('change', function() {
     const lang = this.value;
     changeLanguage(lang);
   });
   
-  // Set initial language
-  changeLanguage('ka'); // Set default to Georgian
+
+  changeLanguage('ka'); 
   

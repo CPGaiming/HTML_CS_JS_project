@@ -1,18 +1,10 @@
 :root {
-    --ty-product-reviews-accent-color: #ffc107;
-    --ty-product-reviews-dropzone-background-color: #fcfcfd;
-    --ty-product-reviews-dropzone-border-color: #fcfcfd;
-    --ty-product-reviews-dropzone-color: #848c99;
     --space-xs: 5px;
     --space-s: 10px;
     --space-m: 15px;
     --space-l: 20px;
 }
 
-* {
-    box-sizing: border-box;
-    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
-}
 
 body {
     font-family: Arial, 'Helvetica Neue', sans-serif;
@@ -37,7 +29,7 @@ body {
     border-radius: 5px;
 }
 
-/* Dark Mode Styles */
+
 body.dark-mode {
     background-color: #121212d8;
     color: #ffffff;
@@ -54,7 +46,7 @@ body.dark-mode main {
 }
 
 body.dark-mode main * {
-    color: #000000; /* Ensure text color is white inside main */
+    color: #000000; 
 }
 
 
@@ -69,9 +61,9 @@ header {
     padding: var(--space-m) var(--space-1);
     display: flex;
     align-items: center;
-    justify-content: space-between; /* Space out elements */
+    justify-content: space-between; 
     gap: 20px;
-    flex-wrap: wrap; /* Allows for wrapping on small screens */
+    flex-wrap: wrap; 
 }
 
 .logo img {
@@ -84,7 +76,7 @@ header {
     align-items: center;
     gap: var(--space-xs);
     width: 100%;
-    max-width: 700px; /* Limit max width */
+    max-width: 700px; 
 }
 
 .search-bar input {
@@ -92,7 +84,7 @@ header {
     font-size: 1em;
     border: 1px solid #f5f2f2;
     border-radius: 5px;
-    width: 80%; /* Adjust width */
+    width: 80%; 
     background-color: #c5cad8;
 }
 
@@ -115,7 +107,7 @@ header {
 .new-menu {
     background-color: #232f3e;
     padding: var(--space-s) var(--space-l);
-    text-align: center; /* Center align the navigation */
+    text-align: center; 
 }
 
 .new-menu ul {
@@ -125,7 +117,7 @@ header {
     gap: var(--space-m);
     margin: 0;
     padding: 0;
-    flex-wrap: wrap; /* Allow wrapping for smaller screens */
+    flex-wrap: wrap; 
 }
 
 .new-menu ul li {
@@ -146,7 +138,7 @@ header {
 
 
 
-/* For large screens, we can control the size to avoid it becoming too large */
+
 @media (max-width: 768px) {
 
     header {
@@ -171,7 +163,7 @@ header {
 
     .new-menu ul li a {
         font-size: 1em;
-        padding: var(--space-xs) var(--space-m); /* Increase touch target size */
+        padding: var(--space-xs) var(--space-m); 
     }
 
     .product h3 {
@@ -228,49 +220,48 @@ header {
 }
 
 
-/* Base styles for product names */
+
 .productName {
     font-family: Arial, sans-serif;
     font-size: 14px;
     line-height: 1.4;
     display: block;
     width: 100%;
-    white-space: nowrap; /* Prevents text from wrapping */
-    overflow: hidden; /* Hides text that overflows */
-    text-overflow: ellipsis; /* Adds "..." when text is cut off */
-    max-width: 200px; /* Sets a limit for the initial text display */
-    transition: max-width 0.3s ease, overflow 0.3s ease; /* Smooth transition */
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+    max-width: 200px; 
+    transition: max-width 0.3s ease, overflow 0.3s ease; 
 }
 
-/* Hover effect to show the full text */
+
 .productName:hover {
-    max-width: 100%; /* Shows the full text */
-    overflow: visible; /* Ensures the full text is visible */
-    white-space: normal; /* Allows the text to wrap when expanded */
+    max-width: 100%;
+    overflow: visible; 
+    white-space: normal; 
 }
 
 
 .product button {
-    background-color: #4CAF50; /* Green background */
-    color: white;              /* White text */
-    border: none;              /* No border */
-    padding: 10px 20px;        /* Padding around the text */
-    text-align: center;        /* Center the text */
-    text-decoration: none;     /* No underline */
-    display: inline-block;     /* Aligns with the content */
-    font-size: 16px;           /* Text size */
-    border-radius: 5px;        /* Rounded corners */
-    cursor: pointer;          /* Pointer cursor on hover */
-    transition: background-color 0.3s, transform 0.2s ease; /* Smooth transition */
+    background-color: #4CAF50; 
+    color: white;              
+    padding: 10px 20px;        
+    text-align: center;        
+    text-decoration: none;     
+    display: inline-block;     
+    font-size: 16px;           
+    border-radius: 5px;        
+    cursor: pointer;          
+    transition: background-color 0.3s, transform 0.2s ease; 
 }
 
 .product button:hover {
-    background-color: #45a049; /* Slightly darker green when hovering */
-    transform: translateY(-2px); /* Slightly lift the button */
+    background-color: #45a049; 
+    transform: translateY(-2px); 
 }
 
 .product button:active {
-    transform: translateY(0); /* Return button to original position when clicked */
+    transform: translateY(0); 
 }
 
 
@@ -353,7 +344,7 @@ header {
 }
 
 .password-strength {
-    color: red; /* Default color */
+    color: red; 
 }
 
 .info-h1 {
@@ -513,7 +504,7 @@ header {
     height: 24px;
   }
   
-  /* .switch:hover */.sun svg {
+ .sun svg {
     animation: rotate 15s linear infinite;
   }
   
@@ -528,7 +519,7 @@ header {
     }
   }
   
-  /* .switch:hover */.moon svg {
+.moon svg {
     animation: tilt 5s linear infinite;
   }
   
@@ -564,12 +555,12 @@ header {
   }
 
 
-  /* Style for the select container */
+
 #languageSelect {
     font-family: Arial, sans-serif;
-    font-size: 14px;  /* Smaller font size */
-    padding: 5px 10px;  /* Reduced padding */
-    border-radius: 6px;  /* Slightly smaller radius */
+    font-size: 14px;  
+    padding: 5px 10px; 
+    border-radius: 6px;  
     border: 1px solid #ccc;
     background-color: #f9f9f9;
     color: #333;
@@ -578,41 +569,41 @@ header {
     transition: all 0.3s ease;
 }
 
-/* Add hover effect to the select element */
+
 #languageSelect:hover {
     border-color: #007bff;
     background-color: #e9f3ff;
 }
 
-/* Style for options within the select */
+
 #languageSelect option {
-    padding: 8px 10px;  /* Reduced padding for options */
+    padding: 8px 10px;  
     background-color: #fff;
     color: #333;
     border: none;
 }
 
-/* Focus effect for select element */
+
 #languageSelect:focus {
     border-color: #007bff;
     outline: none;
 }
 
-/* Additional effect for better visibility */
+
 #languageSelect:focus option {
     background-color: #e9f3ff;
 }
 
 
-/* Main cart container styling */
+
 main {
     font-family: Arial, sans-serif;
     padding: 20px;
-    background-color: #f8f8f8; /* Light background for the cart page */
-    min-height: 100vh; /* Ensure it takes at least the full height of the viewport */
+    background-color: #f8f8f8; 
+    min-height: 100vh; 
 }
 
-/* Cart container styling */
+
 #cart-container {
     background-color: white;
     border-radius: 8px;
@@ -643,14 +634,14 @@ main {
     font-size: 16px;
 }
 
-/* Total price display styling */
+
 #cart-container .total-price {
     font-size: 20px;
     font-weight: bold;
     margin-top: 20px;
 }
 
-/* Action buttons styling */
+
 .action-buttons {
     display: flex;
     justify-content: space-between;
@@ -658,7 +649,7 @@ main {
 }
 
 .action-buttons button {
-    background-color: #4CAF50; /* Green background */
+    background-color: #4CAF50; 
     color: white;
     border: none;
     padding: 12px 30px;
@@ -671,12 +662,12 @@ main {
 }
 
 .action-buttons button:hover {
-    background-color: #45a049; /* Darker green on hover */
-    transform: translateY(-2px); /* Slight lift effect */
+    background-color: #45a049; 
+    transform: translateY(-2px); 
 }
 
 .action-buttons button:active {
-    transform: translateY(0); /* Return button to original position on click */
+    transform: translateY(0); 
 }
 
 .action-buttons button:disabled {
@@ -684,7 +675,7 @@ main {
     cursor: not-allowed;
 }
 
-/* Responsive styling for smaller screens */
+
 @media (max-width: 600px) {
     .action-buttons {
         flex-direction: column;
