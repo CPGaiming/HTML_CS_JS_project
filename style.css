@@ -212,6 +212,30 @@ header {
     font-weight: bold;
 }
 
+
+/* Base styles for product names */
+.productName {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.4;
+    display: block;
+    width: 100%;
+    white-space: nowrap; /* Prevents text from wrapping */
+    overflow: hidden; /* Hides text that overflows */
+    text-overflow: ellipsis; /* Adds "..." when text is cut off */
+    max-width: 200px; /* Sets a limit for the initial text display */
+    transition: max-width 0.3s ease, overflow 0.3s ease; /* Smooth transition */
+}
+
+/* Hover effect to show the full text */
+.productName:hover {
+    max-width: 100%; /* Shows the full text */
+    overflow: visible; /* Ensures the full text is visible */
+    white-space: normal; /* Allows the text to wrap when expanded */
+}
+
+
+
 .contact-image {
     display: flex;
     justify-content: center;
@@ -539,3 +563,5 @@ header {
 #languageSelect:focus option {
     background-color: #e9f3ff;
 }
+
+
