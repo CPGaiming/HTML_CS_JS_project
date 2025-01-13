@@ -14,8 +14,8 @@
             alt="Myamazon.ge ინტერნეტ მაღაზია" title="Myamazon.ge ინტერნეტ მაღაზია">
         </div>
         <div class="search-bar">
-            <input type="text" placeholder="პროდუქციის ძებნა">
-            <button>Search</button>
+            <input type="text" id="searchInput" placeholder="პროდუქციის ძებნა" data-translate="searchPlaceholder">
+            <button id="searchButton" data-translate="searchButton">ძიება</button>
         </div>
 
         <div class="contact-info">
@@ -29,6 +29,8 @@
             <option value="en">English</option>
             <option value="ka" selected>Georgian</option>
         </select>
+
+        <button id="mode-toggle">Dark Mode</button>
 
 
     </header>
@@ -148,6 +150,8 @@
     <h3 class="gar-h3" data-translate="returnPolicyHeader1">გთხოვთ ყურადღებით გაეცნოთ დაბრუნებისა და საგარანტიო მომსახურების პირობებს, რათა მომავალში თავიდან აირიდოთ მოსალოდნელი გაუთვალისწინებელი უსიამოვნებები!</h3>
 
 
+
+    <script src="./light-dark.js"></script>
     <script src="./translations-garantia-script.js"></script>
     <script src="./script.js" ></script>
 </body>

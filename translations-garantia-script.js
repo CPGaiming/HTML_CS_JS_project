@@ -1,6 +1,8 @@
 // Create an object for the translation data
 const translations = {
     "en": {
+      "searchPlaceholder": "Search for products",
+      "searchButton": "Search",
       "homeLink": "Home",
       "contactLink": "Contact",
       "infoLink": "Info",
@@ -66,6 +68,8 @@ const translations = {
       "returnPolicyHeader1": "Please read the return and warranty service terms carefully to avoid unexpected issues in the future!"
     },
     "ka": {
+      "searchPlaceholder": "პროდუქციის ძებნა",
+      "searchButton": "ძიება",
       "homeLink": "მთავარი",
       "contactLink": "კონტაქტი",
       "infoLink": "ძირითადი ინფორმაცია",

@@ -14,8 +14,8 @@
             alt="Myamazon.ge" title="Myamazon.ge">
         </div>
         <div class="search-bar">
-            <input type="text" id="searchInput" placeholder="" data-translate="searchPlaceholder">
-            <button id="searchBtn" data-translate="searchBtn">Search</button>
+            <input type="text" id="searchInput" placeholder="პროდუქციის ძებნა" data-translate="searchPlaceholder">
+            <button id="searchButton" data-translate="searchButton">ძიება</button>
         </div>
 
         <div class="contact-info">
@@ -29,7 +29,11 @@
             <option value="en">English</option>
             <option value="ka" selected>Georgian</option>
         </select>
+
+        <button id="mode-toggle">Dark Mode</button>
+        
     </header>
+
 
     <div class="new-menu">
         <ul>
@@ -95,6 +99,8 @@
 <button class="reg-button" id="registerBtn" data-translate="registerBtn">sign up</button>
 
 
+
+    <script src="./light-dark.js"></script>
     <script src="./language.js"></script>
     <script src="./script.js"></script>
 </body>

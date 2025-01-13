@@ -1,6 +1,8 @@
 {
   "orderPayment": {
     "en": {
+      "searchPlaceholder": "Search for products",
+      "searchButton": "Search",
       "homeLink": "Home",
       "contactLink": "Contact",
       "infoLink": "Info",
@@ -9,7 +11,6 @@
       "warrantyLink": "Warranty",
       "registrationLink": "Registration",
       "authorizationLink": "Authorization",
-      "searchPlaceholder": "Search for products",
       "orderTitle": "Order Payment",
       "howToBuyTitle": "How to Buy?",
       "howToBuyText": "You can place orders on Myamazon without going to a bank branch or store. After selecting a product, you can use the following payment methods:",
@@ -41,6 +42,8 @@
       "insuranceText": "You are 100% insured that you will receive high-quality and safe products. If the product is damaged during delivery, it will be replaced with a new one. If a defect is found within one week of receiving the product, it will also be replaced with a new one. After one week, the standard warranty applies."
     },
     "ka": {
+      "searchPlaceholder": "პროდუქციის ძებნა",
+      "searchButton": "ძიება",
       "homeLink": "მთავარი",
       "contactLink": "კონტაქტი",
       "infoLink": "ძირითადი ინფორმაცია",
@@ -49,7 +52,6 @@
       "warrantyLink": "გარანტია",
       "registrationLink": "რეგისტრაცია",
       "authorizationLink": "ავტორიზაცია",
-      "searchPlaceholder": "პროდუქციის ძებნა",
       "orderTitle": "შეკვეთა ანგარიშსწორება",
       "howToBuyTitle": "როგორ შევიძინოთ?",
       "howToBuyText": "მაიამაზონზე ონლაინ შეკვეთების განხორციელება შეგიძლიათ, ბანკის ფილიალისა და მაღაზიაში მისვლის გარეშე. საიტზე განთავსებულ პროდუქციაზე მოქმედებს ადგილზე მიწოდების სერვისი საქართველოს მასშტაბით, პროდუქციის შერჩევის შემდეგ შეგიძლიათ გამოიყენოთ შემდეგი ტიპის გადახდის არხები:",

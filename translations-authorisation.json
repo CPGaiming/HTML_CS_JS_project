@@ -1,6 +1,8 @@
 {
   "authorisation": {
     "en": {
+      "searchPlaceholder": "Search for products",
+      "searchButton": "Search",
       "email": "Email *",
       "password": "Password *",
       "loginButton": "Log In",
@@ -14,6 +16,8 @@
       "authorizationLink": "Authorization"
     },
     "ka": {
+      "searchPlaceholder": "პროდუქციის ძებნა",
+      "searchButton": "ძიება",
       "email": "ელ.ფოსტა *",
       "password": "პაროლი *",
       "loginButton": "შესვლა",

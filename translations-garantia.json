@@ -1,6 +1,8 @@
 {
   "garantia": {
     "en": {
+      "searchPlaceholder": "Search for products",
+      "searchButton": "Search",
       "homeLink": "Home",
       "contactLink": "Contact",
       "infoLink": "Info",
@@ -67,6 +69,8 @@
 
     },
     "ka": {
+      "searchPlaceholder": "პროდუქციის ძებნა",
+      "searchButton": "ძიება",
       "homeLink": "მთავარი",
       "contactLink": "კონტაქტი",
       "infoLink": "ძირითადი ინფორმაცია",

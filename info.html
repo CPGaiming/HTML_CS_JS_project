@@ -14,8 +14,8 @@
             alt="Myamazon.ge ინტერნეტ მაღაზია" title="Myamazon.ge ინტერნეტ მაღაზია">
         </div>
         <div class="search-bar">
-            <input type="text" placeholder="პროდუქციის ძებნა" data-translate="searchPlaceholder">
-            <button data-translate="searchButton">Search</button>
+            <input type="text" id="searchInput" placeholder="პროდუქციის ძებნა" data-translate="searchPlaceholder">
+            <button id="searchButton" data-translate="searchButton">ძიება</button>
         </div>
 
         <div class="contact-info">
@@ -29,7 +29,11 @@
             <option value="en">English</option>
             <option value="ka" selected>Georgian</option>
         </select>
+
+        <button id="mode-toggle">Dark Mode</button>
+        
     </header>
+
 
     <div class="new-menu">
         <ul>
@@ -79,6 +83,8 @@
     <h4 class="info-h4" data-translate="corporateService"><b>Primeshop.ge</b> გთავაზობთ კორპორატიულ მომსახურებასაც, ჩვენთან შეგიძლიათ შეიძინოთ ტექნიკა 
         კომერციული მიზნებისთვისაც, დაგვიკავშირდით და ჩვენი გუნდი დაგეხმარებათ თქვენი ბიზნესისათვის სწორი არჩევანის გაკეთებაში.</h4>
 
+
+    <script src="./light-dark.js"></script>
     <script src="./language.js"></script>
     <script src="./script.js" ></script>
 </body>
