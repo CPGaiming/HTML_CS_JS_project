@@ -48,6 +48,16 @@ body.dark-mode .product {
     border: 1px solid #444;
 }
 
+body.dark-mode main {
+    background-color: #121212d8;
+    color: #ffffff;
+}
+
+body.dark-mode main * {
+    color: #000000; /* Ensure text color is white inside main */
+}
+
+
 header, .new-menu ul {
     background-color: inherit;
 }
@@ -179,6 +189,11 @@ header {
     .banner p {
         font-size: 1.1em;
     }
+}
+
+
+.index-h3 {
+    margin-left: 40px;
 }
 
 .products {
