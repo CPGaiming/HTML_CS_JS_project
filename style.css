@@ -235,6 +235,30 @@ header {
 }
 
 
+.product button {
+    background-color: #4CAF50; /* Green background */
+    color: white;              /* White text */
+    border: none;              /* No border */
+    padding: 10px 20px;        /* Padding around the text */
+    text-align: center;        /* Center the text */
+    text-decoration: none;     /* No underline */
+    display: inline-block;     /* Aligns with the content */
+    font-size: 16px;           /* Text size */
+    border-radius: 5px;        /* Rounded corners */
+    cursor: pointer;          /* Pointer cursor on hover */
+    transition: background-color 0.3s, transform 0.2s ease; /* Smooth transition */
+}
+
+.product button:hover {
+    background-color: #45a049; /* Slightly darker green when hovering */
+    transform: translateY(-2px); /* Slightly lift the button */
+}
+
+.product button:active {
+    transform: translateY(0); /* Return button to original position when clicked */
+}
+
+
 
 .contact-image {
     display: flex;
@@ -564,4 +588,97 @@ header {
     background-color: #e9f3ff;
 }
 
+
+/* Main cart container styling */
+main {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f8f8f8; /* Light background for the cart page */
+    min-height: 100vh; /* Ensure it takes at least the full height of the viewport */
+}
+
+/* Cart container styling */
+#cart-container {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+#cart-container p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.cart-item:last-child {
+    border-bottom: none;
+}
+
+.cart-item p {
+    margin: 0;
+    font-size: 16px;
+}
+
+/* Total price display styling */
+#cart-container .total-price {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Action buttons styling */
+.action-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.action-buttons button {
+    background-color: #4CAF50; /* Green background */
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s ease;
+}
+
+.action-buttons button:hover {
+    background-color: #45a049; /* Darker green on hover */
+    transform: translateY(-2px); /* Slight lift effect */
+}
+
+.action-buttons button:active {
+    transform: translateY(0); /* Return button to original position on click */
+}
+
+.action-buttons button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* Responsive styling for smaller screens */
+@media (max-width: 600px) {
+    .action-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .action-buttons button {
+        width: 100%;
+        padding: 15px;
+    }
+}
 
